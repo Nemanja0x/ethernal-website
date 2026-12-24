@@ -9,8 +9,7 @@
 .signals .agreement{animation-name:agreement}
 .signals .packet,.signals .agreement{opacity:0;animation-duration:20s;animation-delay:-1.625s;animation-iteration-count:infinite;animation-timing-function:linear}
 .signal-pause{appearance:none;position:absolute;bottom:8px;right:6%;pointer-events:auto;cursor:pointer;width:36px;height:36px;border-radius:50%;border:1px solid #bcbaff40;background:linear-gradient(90deg,#aeb4de 30%,transparent 30% 70%,#aeb4de 70%) center/8px 11px no-repeat}
-.signal-pause:checked{background:none}
-.signal-pause:checked:after{content:"";display:block;margin:auto;border-left:9px solid #bdb6fc;border-block:6px solid transparent;width:9px}
+.signal-pause:checked{background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='%23bdb6fc' d='M3 0L12 6L3 12Z'/%3E%3C/svg%3E") center / 12px 12px no-repeat}
 .signal-pause:checked+svg :is(.packet,.agreement){animation-play-state:paused}
 .signal-pause:hover{border-color:#bcbaff}
 @media(max-width:900px){.signals svg{opacity:.48}}
@@ -125,7 +124,8 @@
 @media(max-width:480px){#expertise .expertise-grid{grid-template-columns:1fr;gap:20px;}}
 @media(prefers-reduced-motion:reduce){#expertise *{animation:none!important;transition:none!important;}}
 
- .about-click{cursor:pointer}.about-more{display:inline-block;margin-top:20px;color:#b9a7ff;text-decoration:none;font-weight:600}.about-more:hover{text-decoration:underline}.about-page{background:radial-gradient(ellipse at 80% 0%,#23203e 0%,transparent 35%),#0b1020}.about-hero{padding-top:100px;padding-bottom:90px}.about-hero h1{font-size:clamp(44px,6vw,88px);line-height:1.05;letter-spacing:-.055em;margin:20px 0}.about-hero h1 span{color:#a9a0ed}.about-hero .hero-description{max-width:700px;margin-bottom:30px}.about-block{padding-top:64px;padding-bottom:64px;border-top:1px solid #ffffff18;scroll-margin-top:90px}.about-block h2{font-size:clamp(28px,3vw,45px);line-height:1.15;letter-spacing:-.035em;margin:16px 0 24px}.about-block p:not(.eyebrow){color:#b9c2d6;line-height:1.7;margin:12px 0}.about-split,.about-media{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about-stats,.about-utilities{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:35px}.about-stats strong{font-size:clamp(36px,5vw,72px);color:#b3a1ff;letter-spacing:-.06em}.about-note{font-size:13px}.about-utilities h3{font-size:24px}.about-media img{width:100%;height:auto;display:block;mask-image:linear-gradient(to right,transparent,black 5%,black 95%,transparent)}@media(max-width:760px){.about-split,.about-media{grid-template-columns:1fr;gap:24px}.about-stats,.about-utilities{grid-template-columns:1fr 1fr}.about-hero{padding-top:55px;padding-bottom:55px}.about-block{padding-top:40px;padding-bottom:40px}}
+ .about-click{cursor:pointer}.about-more{display:inline-block;margin-top:20px;color:#b9a7ff;text-decoration:none;font-weight:600}.about-more:hover{text-decoration:underline}.about-page{background:radial-gradient(ellipse at 80% 0%,#23203e 0%,transparent 35%),#0b1020}.about-hero{padding-top:100px;padding-bottom:90px}.about-hero h1{font-size:clamp(38px,4.38vw,59px);font-weight:600;line-height:1.05;letter-spacing:-.055em;margin:20px 0}.about-hero h1 span{color:#a9a0ed}
+@media(max-width:480px){.about-hero h1{font-size:9.25vw}}.about-hero .hero-description{max-width:700px;margin-bottom:30px}.about-block{padding-top:64px;padding-bottom:64px;border-top:1px solid #ffffff18;scroll-margin-top:90px}.about-block h2{font-size:clamp(28px,3vw,45px);line-height:1.15;letter-spacing:-.035em;margin:16px 0 24px}.about-block p:not(.eyebrow){color:#b9c2d6;line-height:1.7;margin:12px 0}.about-split,.about-media{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about-stats,.about-utilities{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:35px}.about-stats strong{font-size:clamp(36px,5vw,72px);color:#b3a1ff;letter-spacing:-.06em}.about-note{font-size:13px}.about-utilities h3{font-size:24px}.about-media img{width:100%;height:auto;display:block;mask-image:linear-gradient(to right,transparent,black 5%,black 95%,transparent)}@media(max-width:760px){.about-split,.about-media{grid-template-columns:1fr;gap:24px}.about-stats,.about-utilities{grid-template-columns:1fr 1fr}.about-hero{padding-top:55px;padding-bottom:55px}.about-block{padding-top:40px;padding-bottom:40px}}
 .about-stats{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:760px){.about-stats{grid-template-columns:1fr 1fr}}@media(max-width:380px){.about-stats{grid-template-columns:1fr}}
 
 /* Editorial emphasis on research and the people behind Ethernal. */
@@ -143,3 +143,8 @@
 @media(max-width:760px){.about-page .about-research,.about-page .about-team{grid-template-columns:1fr;width:calc(100% - 40px);padding-block:64px;gap:32px}.about-page .about-team > img{grid-column:1;grid-row:2}.about-page .about-team > div{grid-column:1;grid-row:1}}
 
 .about-click{position:relative}.about-click .about-more::after{content:"";position:absolute;inset:0}.about-click:focus-within{outline:1px solid #b9a7ff;outline-offset:4px}
+.about-page .about-others{font-style:italic;color:#b9a7ff;margin-top:25px}
+/* Compact About Us introduction so the team is visible sooner. */
+.about-page .about-hero{padding-top:clamp(48px,5.2vw,72px);padding-bottom:clamp(36px,4vw,56px)}
+.about-page .about-hero .hero-description{margin-bottom:0}
+.about-page .about-team{padding-top:clamp(48px,5vw,80px)}
