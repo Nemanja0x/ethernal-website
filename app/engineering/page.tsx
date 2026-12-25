@@ -18,6 +18,7 @@ export default function Engineering(){
     </Block>
     <Block label="Independent review" title="Security & Audits">
       <p>Send us your architecture, repository scope and release timeline. We’ll identify what to review, agree on the threat model and document each finding with its impact and a recommended fix.</p>
+      <a className="button button-outline" href="/audits">Explore Security Audits →</a>
       <Email label="Request an Audit"/>
     </Block>
     <Block label="Working together" title="How we deliver.">

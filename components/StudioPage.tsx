@@ -1,10 +1,11 @@
+import { ConnectLinks } from '@/components/SocialLinks';
 import Header from './Header';
 import StudioReveal from './StudioReveal';
 import Image from 'next/image';
 import type { ReactNode } from 'react';
 
 export function Email({label}:{label:string}) {
-  return <a className="button button-outline" href={'mailto:hello@ethernal.tech?subject='+encodeURIComponent(label)}>{label} ↗</a>
+  return <a className="button button-outline" href={'mailto:info@ethernal.tech?subject='+encodeURIComponent(label)}>{label} ↗</a>
 }
 
 export function Block({id,label,title,children}:{id?:string,label:string,title:string,children:ReactNode}) {
@@ -45,6 +46,6 @@ export default function StudioPage({venture=false,children}:{venture?:boolean,ch
       <h2>{venture?'Let’s Build Together.':'What’s the hard part?'}</h2>
       <div>{(venture?['Pitch Your Idea','Invest in Our Ventures','Become a Partner']:['Discuss a Project','Request an Audit']).map(label=><Email key={label} label={label}/>)}</div>
     </div></section>
-    <footer className="section-wrap quiet-section"><a href="/">← Ethernal</a><a href={venture?'/engineering':'/venture'}>{venture?'Engineering':'Venture'} Studio →</a></footer>
+    <footer className="section-wrap quiet-section"><a href="/">← Ethernal</a><a href={venture?'/engineering':'/venture'}>{venture?'Engineering':'Venture'} Studio →</a><ConnectLinks/></footer>
   </main>
 }

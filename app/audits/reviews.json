@@ -1,0 +1,546 @@
+[
+  {
+    "name": "dYdX",
+    "logo": "/images/audits/7.png",
+    "url": "https://dydx.exchange/",
+    "reviews": [
+      {
+        "scope": "V4 chain modules, ABCI++, x/clob module",
+        "period": "Q2–Q3 2023",
+        "report": "https://github.com/dydxprotocol/v4-chain/blob/main/audits/Informal-Systems-Audit-Report-Phase-I-II.pdf"
+      },
+      {
+        "scope": "Rewards, one-way bridge from Ethereum to the dYdX chain",
+        "period": "Q3 2023",
+        "report": "https://github.com/dydxprotocol/v4-chain/blob/main/audits/Informal-Systems-Audit-Report-Phase-III.pdf"
+      },
+      {
+        "scope": "x/clob changes, conditional orders",
+        "period": "Q4 2023",
+        "report": "https://github.com/dydxprotocol/v4-chain/blob/main/audits/Informal-Systems-Audit-Report-2023-Q4.pdf"
+      },
+      {
+        "scope": "Risk and safety project, Liquidations",
+        "period": "Q1–Q2 2024",
+        "report": "https://github.com/dydxprotocol/v4-chain/blob/main/audits/Informal-Systems-Audit-Report-2024-Q1.pdf"
+      },
+      {
+        "scope": "LP vault",
+        "period": "Q2 2024",
+        "report": "https://github.com/dydxprotocol/v4-chain/blob/main/audits/Informal-Systems-Audit-Report-2024-Q2%2B.pdf"
+      },
+      {
+        "scope": "Slinky integration",
+        "period": "Q2 2024",
+        "report": "https://github.com/dydxprotocol/v4-chain/blob/main/audits/Informal-Systems-Audit-Report-2024-Q2.pdf"
+      },
+      {
+        "scope": "Batch cancel",
+        "period": ""
+      },
+      {
+        "scope": "CosmWasm Integration and Elixir SC",
+        "period": ""
+      },
+      {
+        "scope": "Megavault",
+        "period": ""
+      },
+      {
+        "scope": "Affiliates program",
+        "period": ""
+      },
+      {
+        "scope": "Permissionless Market Listings",
+        "period": ""
+      },
+      {
+        "scope": "Permissioned Keys",
+        "period": ""
+      }
+    ]
+  },
+  {
+    "name": "Stride",
+    "logo": "/images/audits/15.png",
+    "url": "https://stride.zone/",
+    "reviews": [
+      {
+        "scope": "Stride StakeIBC and ICACallback Modules",
+        "period": "Q4 2022",
+        "report": "https://github.com/informalsystems/audits/blob/main/Stride/2022-11-30%20Audit%20Report%20-%20Stride%20StakeIBC%20ICACallbacks.pdf"
+      },
+      {
+        "scope": "Autopilot & Claim modules",
+        "period": "Q3 2023",
+        "report": "https://github.com/Stride-Labs/audits/blob/main/informal-autopilot-claim-jul-23.pdf"
+      },
+      {
+        "scope": "LSM Support",
+        "period": "Q2 2023"
+      },
+      {
+        "scope": "Rate Limiter",
+        "period": "Q3 2023"
+      },
+      {
+        "scope": "Liquid Staking Celestia Integration",
+        "period": "Q1 2024",
+        "report": "https://github.com/Stride-Labs/audits/blob/main/informal-stTIA-jan-24.pdf"
+      },
+      {
+        "scope": "Trade Route, Batching (UN)Delegations",
+        "period": "Q2 2024",
+        "report": "https://github.com/Stride-Labs/audits/blob/main/informal-trade-route-and-batching-jun-24.pdf"
+      },
+      {
+        "scope": "stTIA migration",
+        "period": "Q3 2024"
+      },
+      {
+        "scope": "StrideManager and StrideVaultAgent smart contracts",
+        "period": "Q4 2024",
+        "report": "https://github.com/Stride-Labs/audits/blob/main/informal-stBGT-oct-24.pdf"
+      },
+      {
+        "scope": "Echosdotfun",
+        "period": "Q4 2024",
+        "report": "https://github.com/Stride-Labs/audits/blob/main/informal-echosdotfun-nov-24.pdf"
+      },
+      {
+        "scope": "Buyback & Burn",
+        "period": "Q4 2024",
+        "report": "https://github.com/Stride-Labs/audits/blob/main/informal-buyback-and-burn-dec-24.pdf"
+      },
+      {
+        "scope": "Stride stBGT Updates",
+        "period": "Q1 2025",
+        "report": "https://github.com/Stride-Labs/audits/blob/main/informal-stBGT-updates-feb-25.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Celestia",
+    "logo": "/images/audits/8.png",
+    "url": "https://celestia.org/",
+    "reviews": [
+      {
+        "scope": "Namespace Merkle Tree library",
+        "period": "Q1 2023",
+        "report": "https://github.com/informalsystems/audits/blob/main/Celestia/2023-03-30%20Celestia%20Namespaced%20Merkle%20Tree%20Library%20Audit.pdf"
+      },
+      {
+        "scope": "Library rsmt2d (RSMT2D library for data availability, Core Celestia modules)",
+        "period": "Q2 2023",
+        "report": "https://github.com/celestiaorg/rsmt2d/blob/main/audit/informal-systems.pdf"
+      },
+      {
+        "scope": "Celestia Quantum Gravity Bridge (Blobstream) and Smart Contracts on Ethereum",
+        "period": "Q3 2023"
+      },
+      {
+        "scope": "Celestia Rollkit",
+        "period": "Q4 2023",
+        "report": "https://github.com/evstack/ev-node/blob/main/docs/audit/informal-systems.pdf"
+      },
+      {
+        "scope": "Celestia TendermintX",
+        "period": "Q1 2024",
+        "report": "https://docs.celestia.org/audits/Blobstream_X-Informal_Systems_Audit.pdf"
+      },
+      {
+        "scope": "Celestia-app",
+        "period": "Q3 2023",
+        "report": "https://github.com/celestiaorg/celestia-app/blob/main/docs/audit/informal-systems-v2.pdf"
+      },
+      {
+        "scope": "Celestia-app",
+        "period": "Q2 2024",
+        "report": "https://github.com/celestiaorg/celestia-app/blob/main/docs/audit/informal-systems-v2.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Osmosis",
+    "logo": "/images/audits/6.png",
+    "url": "https://osmosis.zone/",
+    "reviews": [
+      {
+        "scope": "Token Factory",
+        "period": "Q3 2022",
+        "report": "https://github.com/informalsystems/audits/blob/main/Osmosis/2022-09-30%20Audit%20-%20Osmosis%20Token%20Factory.md"
+      },
+      {
+        "scope": "Balancer and Stableswap pools",
+        "period": "Q4 2022"
+      },
+      {
+        "scope": "CrosschainSwaps & Swaprouter",
+        "period": "Q1 2023",
+        "report": "https://github.com/informalsystems/audits/blob/main/Osmosis/2023-03-27%20Audit%20-%20Osmosis%20Crosschainswaps%20Swaprouter.md"
+      },
+      {
+        "scope": "Concentrated Liquidity module",
+        "period": "Q2 2023",
+        "report": "https://github.com/informalsystems/audits/blob/main/Osmosis/2023-06-23%20Audit%20Report%20-%20Osmosis%20Q2.pdf"
+      },
+      {
+        "scope": "Superfluid staking",
+        "period": "Q3 2023"
+      },
+      {
+        "scope": "Fee Abstraction module",
+        "period": "Q4 2023",
+        "report": "https://github.com/informalsystems/audits/blob/main/Osmosis/2023-30-10%20Audit%20-%20Fee%20Abstraction%20Module%20by%20Notional.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Anoma (Namada)",
+    "logo": "/images/audits/9.png",
+    "url": "https://namada.net/",
+    "reviews": [
+      {
+        "scope": "Namada Multi-asset shielded pool",
+        "period": "Q1 2024",
+        "report": "https://github.com/informalsystems/audits/blob/main/Anoma/2024-02-26%20Namada%20MASP%20Final%20Report.pdf"
+      },
+      {
+        "scope": "Namada ABCI, Replay Protection, Fee And Gas Metering",
+        "period": "Q2 2024",
+        "report": "https://github.com/informalsystems/audits/blob/main/Anoma/2024-04-30%20Namada%20ABCI%2C%20Replay%20Protection%2C%20Fee%20And%20Gas%20Metering%20Final%20Report.pdf"
+      },
+      {
+        "scope": "IBC integration and MASP integration",
+        "period": "Q3 2024",
+        "report": "https://github.com/informalsystems/audits/blob/main/Anoma/2024-08-16%20IBC%20and%20MASP%20integrations%20Final%20Report.pdf"
+      },
+      {
+        "scope": "Namada Governance & PGF",
+        "period": "Q4 2024",
+        "report": "https://github.com/informalsystems/audits/blob/main/Anoma/2024-12-11%20Namada%20Governance%20%26%20PGF.pdf"
+      },
+      {
+        "scope": "Token Finalize Block",
+        "period": "Q4 2024 – Q1 2025",
+        "report": "https://drive.google.com/file/d/1gy6qLj_WJd8DM3T-6ua7DXfpQcbGbwNE/view?usp=drive_link"
+      }
+    ]
+  },
+  {
+    "name": "Neutron",
+    "logo": "/images/audits/13.png",
+    "url": "https://neutron.org/",
+    "reviews": [
+      {
+        "scope": "Code Inspection and Protocol Analysis",
+        "period": "Q4 2023",
+        "report": "https://github.com/neutron-org/audits/blob/main/06.04.2023%20Informal%20Systems%20Audit%20Report.pdf"
+      },
+      {
+        "scope": "Duality v0.5.0 and Cosmos SDK integration",
+        "period": "Q4 2023",
+        "report": "https://github.com/neutron-org/audits/blob/main/Neutron_Duality_v0_5_0_%2B_integration_of_Cosmos_SDK_0_47_v7_20231111.pdf"
+      },
+      {
+        "scope": "Flashloans and State-Verifier",
+        "period": "Q4 2024"
+      },
+      {
+        "scope": "Eth-Signatures",
+        "period": "Q1 2025"
+      },
+      {
+        "scope": "MM Vault Smart Contract",
+        "period": "Q2 2025"
+      }
+    ]
+  },
+  {
+    "name": "Figure",
+    "logo": "/images/audits/17.png",
+    "url": "https://www.figure.com/",
+    "reviews": [
+      {
+        "scope": "Provenance Smart Contracts",
+        "period": "Q1 2023"
+      },
+      {
+        "scope": "ATS & Funding Trading Bridge smart contracts",
+        "period": "Q2 2024"
+      },
+      {
+        "scope": "Group member approval",
+        "period": "Q4 2024"
+      },
+      {
+        "scope": "Forward market",
+        "period": "Q4 2024"
+      }
+    ]
+  },
+  {
+    "name": "Archway",
+    "logo": "/images/audits/18.png",
+    "url": "https://archway.io/",
+    "reviews": [
+      {
+        "scope": "Vesting & Withdrawal SCs",
+        "period": "Q3 2023",
+        "report": "https://github.com/archway-network/audits/blob/main/Informal%20Systems/2023-11-01%20-%20Archway%202023-Q3.pdf"
+      },
+      {
+        "scope": "Callback & CWfees modules",
+        "period": "Q1 2024",
+        "report": "https://github.com/archway-network/audits/blob/main/Informal%20Systems/2024-02-08%20-%20Archway%202024-Q1.pdf"
+      },
+      {
+        "scope": "CWerrors, CWica modules",
+        "period": "Q2 2024",
+        "report": "https://github.com/archway-network/audits/blob/main/Informal%20Systems/2024-05-16%20-%20Archway%202024-Q2.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Gear-Vara",
+    "logo": "/images/audits/5.png",
+    "url": "https://vara.network/",
+    "reviews": [
+      {
+        "scope": "Gear-Vara Bridge 1",
+        "period": "Q2 2024"
+      },
+      {
+        "scope": "ZK Bridge (ZK Prover – Vara to Ethereum, Circuits, Ethereum Smart Contracts)",
+        "period": "Q3 2024",
+        "report": "https://github.com/gear-tech/gear-bridges/blob/main/audits/ethernal.pdf"
+      },
+      {
+        "scope": "Gear-Vara Bridge 2 (Ethereum to Vara, Standards - VFT service)",
+        "period": "Q1 2025",
+        "report": "https://github.com/gear-tech/gear-bridges/blob/main/audits/ethernal_2.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Polymer",
+    "logo": "/images/audits/22.png",
+    "url": "https://www.polymerlabs.org/",
+    "reviews": [
+      {
+        "scope": "IBC cross-chain communication",
+        "period": "Q1 2024"
+      },
+      {
+        "scope": "vIBC smart contracts",
+        "period": "Q2 2024"
+      },
+      {
+        "scope": "Reaudit + light clients",
+        "period": "Q3 2024"
+      }
+    ]
+  },
+  {
+    "name": "Union",
+    "logo": "/images/audits/12.png",
+    "url": "https://union.build/",
+    "reviews": [
+      {
+        "scope": "IBC in Sol, CometBLS, UCS01Relay in Sol and Rust, Uniond, ETH LC, Cosmos SDK Fork",
+        "period": "Q3 2024",
+        "report": "https://github.com/unionlabs/audits/blob/main/audits/2__Union_2024_Q3-v2-20240902_111533.pdf"
+      },
+      {
+        "scope": "Uniond, Cosmos-SDK, IBC-GO, CosmWasm and CometBLS",
+        "period": "Q2 2024"
+      },
+      {
+        "scope": "Union IBC Implementation in Solidity",
+        "period": "Q1 2024",
+        "report": "https://drive.google.com/file/d/1KdUAyJPGfpx2sGIxM31-RHGuW3xLd7hJ/view?usp=drive_link"
+      }
+    ]
+  },
+  {
+    "name": "Apex",
+    "logo": "/images/audits/4.png",
+    "url": "https://apexfusion.org/",
+    "reviews": [
+      {
+        "scope": "IBFT, Nexus Consensus layer, Nexus Engine",
+        "period": "Q1 2025"
+      },
+      {
+        "scope": "Route3 Apex Wallet - Babelfish, Apex Native Wallet, R3vamp",
+        "period": "Q3 2024"
+      }
+    ]
+  },
+  {
+    "name": "Duality",
+    "logo": "/images/audits/16.png",
+    "url": "https://duality.xyz/",
+    "reviews": [
+      {
+        "scope": "DEX - combination of AMMs and order books advantages",
+        "period": "Q1 2023"
+      },
+      {
+        "scope": "DEX and Incentives module",
+        "period": "Q2 2023",
+        "report": "https://github.com/informalsystems/audits/blob/main/Duality/2023-05-16%20Audit%20Report%20-%20Duality%20Dex%20and%20Incentives%20modules.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Polygon",
+    "logo": "/images/audits/3.png",
+    "url": "https://polygon.technology/",
+    "reviews": [
+      {
+        "scope": "Heimdall v2, ABCI++, Cosmos SDK Modules & CometBFT Fork Changes",
+        "period": "Q1 2025"
+      },
+      {
+        "scope": "Bor Updates for Heimdall Decoupling",
+        "period": "Q2 2025"
+      }
+    ]
+  },
+  {
+    "name": "Router",
+    "logo": "/images/audits/21.png",
+    "url": "https://www.routerprotocol.com/",
+    "reviews": [
+      {
+        "scope": "Router infrastructure, pt.1 (Router chain modules, Gateway smart contracts, Middleware contract, Orchestrator app, Relayer app)",
+        "period": "Q3 2023"
+      },
+      {
+        "scope": "Router infrastructure, pt.2 (Router chain module: x/voyager, Asset forwarder contract (Solidity), Middleware contracts, Asset bridge contract (Solidity), Middleware contracts (asset bridge and fee manager))",
+        "period": "Q4 2023",
+        "report": "https://github.com/router-protocol/audit-reports/blob/main/Router%20Chain%20(2024-01-09).pdf"
+      }
+    ]
+  },
+  {
+    "name": "Skip",
+    "logo": "/images/audits/14.png",
+    "url": "https://skip.money/",
+    "reviews": [
+      {
+        "scope": "Skip: MEV Tendermint",
+        "period": "Q2 2023",
+        "report": "https://github.com/informalsystems/audits/blob/main/Skip/2023-04-11%20Audit%20Report%20-%20Skip%20Mev%20Tendermint.pdf"
+      },
+      {
+        "scope": "Slinky (Distributed Oracle)",
+        "period": "Q4 2023"
+      }
+    ]
+  },
+  {
+    "name": "Axelar",
+    "logo": "/images/audits/20.png",
+    "url": "https://axelar.network/",
+    "reviews": [
+      {
+        "scope": "Axelar: axelarnet",
+        "period": "Q3 2023",
+        "report": "https://github.com/axelarnetwork/audits/blob/main/audits/2023-04%20Informal%20Systems.pdf"
+      }
+    ]
+  },
+  {
+    "name": "B-Harvest",
+    "logo": "/images/audits/10.png",
+    "url": "https://bharvest.io/",
+    "reviews": [
+      {
+        "scope": "Precompiles & x_inflation",
+        "period": "Q2 2025"
+      }
+    ]
+  },
+  {
+    "name": "Babylon",
+    "logo": "/images/audits/2.png",
+    "url": "https://babylonlabs.io/",
+    "reviews": [
+      {
+        "scope": "Genesis v2 Upgrade",
+        "period": "Q2 2025",
+        "report": "https://docs.babylonlabs.io/assets/files/informal_system_genesis_v2_final_audit_2025_06.pdf"
+      }
+    ]
+  },
+  {
+    "name": "ChainBerry",
+    "logo": "/images/audits/0.png",
+    "url": "https://www.chainberry.com/",
+    "reviews": [
+      {
+        "scope": "ChainBerry Vault",
+        "period": "Q2 2026"
+      }
+    ]
+  },
+  {
+    "name": "Curvy",
+    "logo": "/images/audits/1.png",
+    "url": "https://www.curvy.box/",
+    "reviews": [
+      {
+        "scope": "Curvy protocol smart contracts",
+        "period": "Q1 2026"
+      }
+    ]
+  },
+  {
+    "name": "ICON",
+    "logo": "/images/audits/23.png",
+    "url": "https://icon.community/",
+    "reviews": [
+      {
+        "scope": "IBC Implementation",
+        "period": "Q4 2023"
+      }
+    ]
+  },
+  {
+    "name": "Interchain Foundation",
+    "logo": "/images/audits/19.png",
+    "url": "https://interchain.io/",
+    "reviews": [
+      {
+        "scope": "Interchain Security modules",
+        "period": "Q1 2023"
+      }
+    ]
+  },
+  {
+    "name": "Ripple EVM Sidechain",
+    "logo": "/images/audits/11.png",
+    "url": "https://www.xrplevm.org/",
+    "reviews": [
+      {
+        "scope": "Blockchain Client (XRPLEVM node, EVMOS)",
+        "period": "Q1 2025",
+        "report": "https://github.com/informalsystems/audits/blob/main/Ripple/2025-03-25%20XRPL%20EVM%20Sidechain.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Timewave",
+    "logo": "/images/audits/24.png",
+    "url": "https://timewave.computer/",
+    "reviews": [
+      {
+        "scope": "Stride LP Covenant audit",
+        "period": "Q3 2023",
+        "report": "https://github.com/timewave-computer/covenants/blob/main/audits/17-08-2023-informal-timewave-covenants-audit.pdf"
+      }
+    ]
+  }
+]

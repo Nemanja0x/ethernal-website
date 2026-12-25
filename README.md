@@ -32,4 +32,4 @@ npm run start
 - Navigation labels and project descriptions are draft content for review.
 - The existing `ethernal.tech` website is not changed or connected to this project.
 - Background animation is intentionally postponed until the static design is approved.
-- Replace `hello@ethernal.tech` if another public contact address should be used.
+- Replace `info@ethernal.tech` if another public contact address should be used.

@@ -1,3 +1,4 @@
+import ProjectLogo from './ProjectLogo';
 import { projects } from './projects';
 import ExpertiseArt from './ExpertiseArt';
 
@@ -26,7 +27,7 @@ export function Projects() {
               <div className="project-topline">
                 <span>{p.studio}</span><span className="project-arrow" aria-hidden="true">↗</span>
               </div>
-              <div><h3>{p.name}</h3><span className="project-area">{p.area}</span></div>
+              <div className="featured-title"><div><h3>{p.name}</h3><span className="project-area">{p.area}</span></div><ProjectLogo file={p.logo}/></div>
               <div className="challenge"><h4>The Challenge</h4><p>{p.challenge}</p></div>
               <div><h4>The Solution</h4><p>{p.solution}</p></div>
             </a>
@@ -38,4 +39,4 @@ export function Projects() {
 }
 
 export function Team(){return <section className="team-section section-wrap about-click" id="team"><div><p className="eyebrow">The people behind the work</p><h2>University professors,<br/><span>engineers and problem solvers.</span></h2><p className="section-intro">At Ethernal, we combine academic research with years of industry experience to solve complex technological challenges. Our expertise spans critical infrastructure, artificial intelligence, distributed systems, blockchain and security.</p><a className="about-more" href="/about#people">Meet our people ↗</a></div><div className="team-placeholder"><span>ETHERNAL</span><span>Novi Sad, Serbia</span></div></section>}
-export function Contact(){return <section className="contact-section section-wrap" id="contact"><p className="eyebrow">Have a complex challenge?</p><div className="contact-row"><h2>Give us<br/><span>the hard part.</span></h2><a className="button button-primary" href="mailto:hello@ethernal.tech">Start a conversation <span aria-hidden="true">↗</span></a></div></section>}
+export function Contact(){return <section className="contact-section section-wrap" id="contact"><p className="eyebrow">Have a complex challenge?</p><div className="contact-row"><h2>Give us<br/><span>the hard part.</span></h2><a className="button button-primary" href="mailto:info@ethernal.tech">Start a conversation <span aria-hidden="true">↗</span></a></div></section>}
