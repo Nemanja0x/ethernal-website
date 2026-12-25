@@ -13,7 +13,7 @@ export default function Engineering(){
     <Block label="Selected projects" title="Engineering in practice.">
       <List rows={[
         ['Apex Fusion','Bridge infrastructure connects UTXO and EVM environments. The engineering challenge is keeping transfers consistent across different finality rules.'],
-        ['Blade','An EVM-compatible blockchain with instant finality. Work spans the consensus engine, transaction execution and storage performance.']
+        ['Project Mandala','The BIS Innovation Hub and its partners explored how to automate compliance checks for cross-border payments.']
       ]}/>
     </Block>
     <Block label="Independent review" title="Security & Audits">

@@ -12,6 +12,7 @@ export default function Venture(){
       <h3>Moving digital assets across networks</h3>
       <p>Skyline connects networks that use different transaction models. Its bridge lets people move assets between Cardano, Apex Fusion, Base and BNB Chain.</p>
       <Email label="Meet the Skyline Team"/>
+      <a className="button button-outline" href="/projects#venture">View All Ventures →</a>
     </Block>
     <Block label="For investors" title="Invest in Engineering-Driven Ventures.">
       <p>Tell us which markets and company stages you invest in. We can introduce you to the founders and walk you through the product, its technical risks and the next milestone.</p>
