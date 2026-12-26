@@ -305,6 +305,7 @@
 .audit-intro h1 span,.audit-stats dd{background:linear-gradient(105deg,#80affe,#af80ff 70%,#d19aff);background-clip:text;color:transparent}
 .audit-intro p:not(.eyebrow),.audit-note,.audit-contact p:not(.eyebrow){font-size:17px;line-height:1.65;max-width:560px;color:#bbc3d8;margin:22px 0 26px}
 .audit-art{width:100%;aspect-ratio:5/4;background:url('/images/audit-shield.svg') center/contain no-repeat;filter:drop-shadow(0 0 25px #6852de55)}
+.audit-intro .audit-art{transform:scale(.80)}
 .audit-stats{margin:0;display:grid;grid-template-columns:repeat(3,1fr);background:linear-gradient(120deg,#131b31,#151427);padding:34px 0;border:1px solid #afb5ff22;border-radius:18px}
 .audit-stats div{display:flex;flex-direction:column-reverse;text-align:center;justify-content:end;gap:6px;padding:0 8px}
 .audit-stats div+div{border-left:1px solid #ffffff24}
@@ -344,7 +345,7 @@
 .audit-org tr>:nth-child(2){width:16%;color:#abb8d4;white-space:nowrap}
 .audit-org tr>:last-child{width:130px;text-align:right}
 .audit-org a:hover,.audit-count button:hover{text-decoration:underline}
-.audit-contact{padding:65px 0 85px;text-align:left;background:radial-gradient(ellipse 60% 100% at 50% 100%,#4930804a,transparent)}
+.audit-contact{text-align:left}
 .audit-contact p:not(.eyebrow){margin:18px 0 28px}
 @media(max-width:970px){
  .audit-expertise ul{grid-template-columns:1fr 1fr}

@@ -42,13 +42,15 @@ export default function Audits() {
         <p className="audit-note">These audits were conducted by Ethernal engineers, some in collaboration with Informal Systems.</p>
         <Directory/>
       </section>
-      <section id="contact" className="audit-contact">
+    </div>
+    <section id="contact" className="studios">
+      <div className="section-wrap audit-contact">
         <p className="eyebrow">Get in touch</p>
         <h2>Let’s secure your system.</h2>
         <p>Share your project scope and release timeline with our engineers.</p>
         <a className="button button-primary" href="mailto:info@ethernal.tech?subject=Security%20Audit%20Request">Request an audit <span className="action-icon" aria-hidden="true"></span></a>
-      </section>
-    </div>
+      </div>
+    </section>
     <Footer/>
   </main>
 }
