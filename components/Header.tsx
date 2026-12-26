@@ -2,7 +2,7 @@
 import { useEffect, useRef } from 'react';
 import { SocialIcons } from './SocialLinks';
 import BrandMark from './BrandMark';
-const links = [['Venture Studio','/venture'],['Engineering Studio','/engineering'],['Expertise','/#expertise'],['Projects','/projects'],['Audits','/audits'],['About Us','/about']];
+const links = [['Venture Studio','/venture'],['Engineering Studio','/engineering'],['Projects','/projects'],['Audits','/audits'],['About Us','/about']];
 export default function Header({active=''}:{active?:string}) {
   const header = useRef<HTMLElement>(null);
   useEffect(() => {
@@ -11,7 +11,7 @@ export default function Header({active=''}:{active?:string}) {
     window.addEventListener('scroll', update, { passive: true });
     return () => window.removeEventListener('scroll', update);
   }, []);
-  return <header ref={header} className="site-header"><div className="header-inner"><BrandMark /><nav aria-label="Main navigation" className="desktop-nav">{links.map(([label,href])=><a key={label} aria-current={active===href?'page':undefined} href={href}>{label}</a>)}</nav><SocialIcons/><a className="button button-outline header-cta" href={active==='/about'?'/#contact':'#contact'}>Get in touch</a><details className="nav-fold">
+  return <header ref={header} className="site-header"><div className="header-inner"><BrandMark /><nav aria-label="Main navigation" className="desktop-nav">{links.map(([label,href])=><a key={label} aria-current={active===href?'page':undefined} href={href}>{label}</a>)}</nav><SocialIcons/><a className="button button-outline header-cta" href="mailto:info@ethernal.tech">Get in touch</a><details className="nav-fold">
       <summary aria-label="Menu">☰</summary>
       <nav aria-label="Mobile navigation">{links.map(([label,href])=><a key={label} aria-current={active===href?'page':undefined} href={href} onClick={e=>e.currentTarget.closest('details')?.removeAttribute('open')}>{label}</a>)}<SocialIcons/></nav>
     </details></div></header>; }

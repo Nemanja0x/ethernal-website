@@ -12,7 +12,7 @@ export const projects = [
     name: 'AI Defender', logo: 'ai-defender.svg', studio: 'Venture Studio', area: 'AI & Security',
     challenge: 'A single attack can look like harmless activity when each system sees only part of it.',
     solution: 'We’re building an AI security platform that connects clues across cloud services, apps and servers to flag coordinated attacks.',
-    url: 'https://srdjan-ethernal.github.io/ai-defender-site/whole-company/',
+    url: 'https://aidefender.dev/',
   },
   {
     contribution: "The BIS Innovation Hub and its partners explored how banks could verify compliance before sending funds, without sharing sensitive customer data.",

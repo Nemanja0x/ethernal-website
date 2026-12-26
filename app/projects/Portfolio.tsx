@@ -9,7 +9,10 @@ const filters = ['All', 'Venture Studio', 'Engineering Studio'];
 export default function Portfolio() {
   const [filter, setFilter] = useState('All');
   useEffect(() => {
-    const update = () => setFilter(location.hash === '#venture' ? 'Venture Studio' : 'All');
+    const update = () => {
+      const studio = location.hash.slice(1);
+      setFilter(studio === 'venture' ? 'Venture Studio' : studio === 'engineering' ? 'Engineering Studio' : 'All');
+    };
     update();
     window.addEventListener('hashchange', update);
     return () => window.removeEventListener('hashchange', update);
@@ -17,13 +20,15 @@ export default function Portfolio() {
   return <>
     <div className="work-head">
       <div className="work-intro">
+        <div className="eyebrow">Our work</div>
         <h1>Projects<span>.</span></h1>
         <p>A selection of major engineering projects and technology ventures built by our team.</p>
       </div>
       <div className="work-filters" role="group" aria-label="Filter projects by studio">
         {filters.map(label => <button key={label} aria-pressed={filter === label}
           onClick={() => {
-            if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+            const hash = label === 'All' ? '' : label === 'Venture Studio' ? '#venture' : '#engineering';
+            history.replaceState(history.state, '', location.pathname + location.search + hash);
             setFilter(label);
           }}>{label}</button>)}
       </div>
@@ -38,7 +43,7 @@ export default function Portfolio() {
           <div className="work-problem"><h3>The Challenge</h3><p>{p.challenge}</p></div>
           <div><h3>{!p.contribution ? 'The Solution' : p.name === 'Project Mandala' ? 'The Approach' : 'Our Contribution'}</h3><p>{p.contribution ?? p.solution}</p></div>
           <ul aria-label="Technologies">{p.technologies.map(tag => <li key={tag}>{tag}</li>)}</ul>
-          <a href={p.url} target="_blank" rel="noopener noreferrer" aria-label={`${p.linkLabel ?? 'Visit Project'}: ${p.name} (opens in a new tab)`}>{p.linkLabel ?? 'Visit Project'} <span aria-hidden="true">↗</span></a>
+          <a href={p.url} target="_blank" rel="noopener noreferrer" aria-label={`${p.linkLabel ?? 'Visit project'}: ${p.name} (opens in a new tab)`}>{p.linkLabel ?? 'Visit project'} <span className="action-icon" aria-hidden="true"></span></a>
         </article>
       ))}
     </div>

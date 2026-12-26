@@ -1,4 +1,4 @@
-import { ConnectLinks } from '@/components/SocialLinks';
+import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import { Contact } from '@/components/Sections';
 import Portfolio from './Portfolio';
@@ -16,7 +16,7 @@ export default function ProjectsPage() {
         <Portfolio/>
       </div>
       <Contact/>
-      <footer className="section-wrap quiet-section"><a href="/">← Ethernal</a><a href="/about">About Us →</a><ConnectLinks/></footer>
+      <Footer/>
     </main>
   );
 }

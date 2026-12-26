@@ -1,11 +1,11 @@
-import { ConnectLinks } from '@/components/SocialLinks';
+import Footer from '@/components/Footer';
 import Header from './Header';
 import StudioReveal from './StudioReveal';
 import Image from 'next/image';
 import type { ReactNode } from 'react';
 
 export function Email({label}:{label:string}) {
-  return <a className="button button-outline" href={'mailto:info@ethernal.tech?subject='+encodeURIComponent(label)}>{label} ↗</a>
+  return <a className="button button-outline" href={'mailto:info@ethernal.tech?subject='+encodeURIComponent(label)}>{label} <span className="action-icon" aria-hidden="true"></span></a>
 }
 
 export function Block({id,label,title,children}:{id?:string,label:string,title:string,children:ReactNode}) {
@@ -29,11 +29,10 @@ export default function StudioPage({venture=false,children}:{venture?:boolean,ch
         <p className="eyebrow">{venture?'Venture':'Engineering'} Studio</p>
         <h1>{venture?'We Build Companies.':'Give Us'}<br/><span>{venture?'Together.':'the Hard Part.'}</span></h1>
         <p className="hero-description">{venture?
-          'We start technology companies from our own ideas and join founders as technical co-founders. Together, we test the idea, build the product and grow the team.':
+          'We turn our own ideas into technology companies and join other founders as technical co-founders to build theirs.':
           'We design, build and audit distributed systems, AI applications and blockchain protocols. Bring us the part your team is still trying to solve.'}</p>
         <div className="hero-actions">
-          <a className="button button-primary" href={venture?'#ventures':'#services'}>{venture?'Explore Our Ventures':'Explore Expertise'} ↓</a>
-          <a className="button button-outline" href="#contact">{venture?'Partner With Us':'Discuss a Project'} ↗</a>
+          <a className="button button-primary" href="#contact">{venture ? 'Partner with us' : 'Discuss a project'} <span className="action-icon" aria-hidden="true"></span></a>
         </div>
       </div>
       <div className="visual-card feature-photo">
@@ -41,11 +40,23 @@ export default function StudioPage({venture=false,children}:{venture?:boolean,ch
       </div>
     </section>
     {children}
-    <section id="contact" className="studios"><div className="section-wrap closing">
-      <p className="eyebrow">Get in touch</p>
-      <h2>{venture?'Let’s Build Together.':'What’s the hard part?'}</h2>
-      <div>{(venture?['Pitch Your Idea','Invest in Our Ventures','Become a Partner']:['Discuss a Project','Request an Audit']).map(label=><Email key={label} label={label}/>)}</div>
-    </div></section>
-    <footer className="section-wrap quiet-section"><a href="/">← Ethernal</a><a href={venture?'/engineering':'/venture'}>{venture?'Engineering':'Venture'} Studio →</a><ConnectLinks/></footer>
+    <section id="contact" className="studios">
+      {venture ? (
+        <div className="section-wrap closing">
+          <p className="eyebrow">Get in touch</p>
+          <h2>Let’s build together.</h2>
+          <div>{['Pitch your idea','Invest in our ventures','Become a partner'].map(label=><Email key={label} label={label}/>)}</div>
+        </div>
+      ) : (
+        <div className="section-wrap closing contact-row">
+          <hgroup>
+            <p className="eyebrow">Get in touch</p>
+            <h2>What’s the hard part?</h2>
+          </hgroup>
+          <Email label="Discuss a project"/>
+        </div>
+      )}
+    </section>
+    <Footer/>
   </main>
 }

@@ -38,11 +38,11 @@ export default function Directory() {
             <td>{review.scope}</td>
             <td>{review.period || 'Undated'}</td>
             <td>{'report' in review && review.report ?
-              <a href={review.report} target="_blank" rel="noopener noreferrer" aria-label={'View report for '+review.scope}>View report ↗</a> :
+              <a href={review.report} target="_blank" rel="noopener noreferrer" aria-label={'View report for '+review.scope}>View report <span className="action-icon" aria-hidden="true"></span></a> :
               <span aria-label="No report linked">—</span>}</td>
           </tr>)}</tbody>
         </table>
-        <a href={org.url} target="_blank" rel="noopener noreferrer">Visit {org.name} ↗</a>
+        <a href={org.url} target="_blank" rel="noopener noreferrer">Visit {org.name} <span className="action-icon" aria-hidden="true"></span></a>
       </div>
     </details>)}
   </div>
