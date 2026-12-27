@@ -23,6 +23,10 @@ const pages = {
     title: 'Security & Audits | Ethernal',
     description: 'Explore security reviews by Ethernal engineers, from consensus protocols and smart contracts to cross-chain bridges.'
   },
+  '/brand-assets': {
+    title: 'Brand Assets | Ethernal',
+    description: 'Download Ethernal logos and symbols as transparent PNG or vector SVG files and copy the official brand colors.'
+  },
   '/about': {
     title: 'About Us | Ethernal',
     description: 'Meet the Ethernal team, explore our scientific publications and discover how our roots in smart grid engineering shape our work today.'

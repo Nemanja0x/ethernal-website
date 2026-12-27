@@ -1008,3 +1008,10 @@ main :is(.studio-grid, .chapter:not(.chapter-split), .closing, .audit-expertise,
   .site-header .brand:hover img { filter: brightness(1.2) drop-shadow(0 0 5px #9864ff66); }
 }
 .site-header .brand:focus-visible { outline: 2px solid #c39aff; outline-offset: 4px; border-radius: 4px; }
+
+.footer-identity { display: grid; justify-items: start; gap: 5px; }
+.site-footer a.footer-assets {
+  display: inline-flex; gap: 6px; align-items: center;
+  color: #beb1e1; font-size: 13px; line-height: 1.55;
+}
+.site-footer a.footer-assets:hover { color: #e0caff; }
