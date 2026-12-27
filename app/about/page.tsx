@@ -1,8 +1,16 @@
+import publications from '@/data/publications.json';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import Image from 'next/image';
 
 export const metadata = {title:'About Us | Ethernal'};
+
+const selectedPapers = publications
+  .filter(paper => paper.selected)
+  .sort((a,b) => a.selected! - b.selected!);
+const publicationCount = publications.length >= 100
+  ? Math.floor(publications.length / 100) * 100 + '+'
+  : String(publications.length);
 
 const founders = [
   { name: "Srđan Vukmirović", role: "CEO",
@@ -21,9 +29,30 @@ export default function AboutPage() {
     <Header active="/about"/>
     <section className="section-wrap about-hero"><p className="eyebrow">About Ethernal</p><h1>Built on Knowledge.<br/><span>Driven by Engineering.</span></h1><p className="hero-description">We bring academic research and real-world engineering together to build technology companies and solve complex technological challenges.</p></section>
 <section className="section-wrap about-block about-media about-team" id="people"><p className="eyebrow">Who we are</p><div><h2>The Team</h2><p>Our team brings together university professors, researchers and highly skilled senior engineers with extensive experience in designing and building complex systems.</p><p>We combine academic knowledge, scientific research and practical engineering experience to solve complex technological challenges and develop innovative solutions.</p></div><Image alt="Ethernal team members at conferences, presentations and team events" src="/images/team-collage.webp" width={859} height={844} sizes="(max-width: 760px) 95vw, 60vw" /><section className="about-founders" id="founders" aria-labelledby="founders-heading"><h3 id="founders-heading" className="about-subheading">The Founders</h3><div className="founder-grid">{founders.map(founder=><article className="founder-card" key={founder.name}><div className={`founder-portrait${founder.photo ? " founder-portrait--photo" : ""}`}>{founder.photo ? <Image src={founder.photo} alt={founder.name} fill sizes="(max-width: 600px) 90vw, 33vw" unoptimized /> : <span>Portrait</span>}</div><div className="founder-copy"><h4>{founder.name}<span className="founder-degree">, PhD</span></h4><span className="founder-role">Co-Founder &amp; {founder.role}</span>{founder.bio && <p>{founder.bio}</p>}<a className="founder-link" href={founder.linkedin} target="_blank" rel="noopener noreferrer" aria-label={`LinkedIn profile of ${founder.name} (opens in a new tab)`}>LinkedIn <span className="action-icon" aria-hidden="true"></span></a></div></article>)}</div></section></section>
-<section className="section-wrap about-block about-media about-research"><div><p className="eyebrow">Academic work</p><h2>Research and Innovation</h2><p>Our research spans neural networks, smart grids, distributed systems, artificial intelligence, blockchain technologies and security.</p><p>Our team combines academic research with practical engineering, applying scientific knowledge to real-world technological challenges.</p><div className="research-stat"><strong>200+</strong><span>Scientific publications</span></div></div><Image alt="Collage of selected scientific publications by Ethernal team members" src="/images/research-collage.webp" width={737} height={673} sizes="(max-width: 760px) 95vw, 60vw" /><section hidden className="about-publications" id="publications" aria-labelledby="publications-heading"><h3 id="publications-heading" className="about-subheading">Selected Publications</h3><div className="publication-grid">{[0,1,2,3,4,5].map(i=><article className="publication-entry" key={i}><h4>Publication title</h4><span>Authors · Journal or conference · Year</span><span className="publication-pending">Publication link ↗</span></article>)}</div><div className="publication-download"><div><h4>Complete list of scientific publications</h4><p>PDF document</p></div><span className="pending-download">Download PDF <span aria-hidden="true">↓</span><small>Coming soon</small></span></div></section></section>
+<section className="section-wrap about-block about-media about-research"><div><p className="eyebrow">Academic work</p><h2>Research and Innovation</h2><p>Our research spans neural networks, smart grids, distributed systems, artificial intelligence, blockchain technologies and security.</p><p>Our team combines academic research with practical engineering, applying scientific knowledge to real-world technological challenges.</p></div><Image alt="Collage of selected scientific publications by Ethernal team members" src="/images/research-collage.webp" width={737} height={673} sizes="(max-width: 760px) 95vw, 60vw" />
+      <section className="about-publications" id="publications" aria-labelledby="publications-heading">
+        <h3 id="publications-heading" className="about-subheading">Selected Publications</h3>
+        <ul className="publication-list">
+          {selectedPapers.map(paper => (
+            <li key={paper.id}>
+              <a className="publication-link" href={paper.url} target="_blank" rel="noopener noreferrer">
+                <span className="publication-year">{paper.year}</span>
+                <span className="publication-title">{paper.title}<span className="publication-venue">{paper.venue}</span></span>
+                <span className="action-icon" aria-hidden="true"></span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <a className="publication-download" download="Ethernal-Publications.pdf" href="/Ethernal-Publications.pdf">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
+          </svg>
+          Download Full Publication List (PDF)
+        </a>
+      </section>
+    </section>
 <section className="section-wrap about-block" id="roots"><p className="eyebrow">Our roots</p><div className="about-split"><div><h2>From critical infrastructure<br/>to emerging technologies.</h2></div><div><p>Ethernal has its roots in the smart grid industry. Many of our engineers gained extensive experience at <strong>Schneider Electric</strong>, developing mission-critical systems for electricity distribution.</p><p>Our engineers supported major utilities across North America, Europe and beyond, including PG&amp;E, Unareti, Xcel Energy, PECO and many others.</p><p>That experience shaped our expertise in distributed systems, real-time data processing, distributed transactions, reliability and high availability — capabilities we apply across industries today.</p></div></div></section>
-<section className="section-wrap about-block"><p className="eyebrow">Experience at scale</p><div className="about-stats"><div><strong>$5B</strong><p>Value of audited projects</p></div><div><strong>200+</strong><p>Scientific publications</p></div><div><strong>75</strong><p>Power distribution utilities</p></div></div></section>
+<section id="experience" className="section-wrap about-block"><p className="eyebrow">Experience at scale</p><div className="about-stats"><div><strong>$5B</strong><p>Value of audited projects</p></div><div><strong>{publicationCount}</strong><p>Scientific publications</p></div><div><strong>75</strong><p>Power distribution utilities</p></div></div></section>
 <section id="contact" className="section-wrap contact-section"><p className="eyebrow">Get in touch</p><div className="contact-row"><h2>Let’s solve something complex.</h2><a className="button button-primary" href="mailto:info@ethernal.tech">Start a conversation <span className="action-icon" aria-hidden="true"></span></a></div></section><Footer/>
   </main>;
 }

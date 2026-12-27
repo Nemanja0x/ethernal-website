@@ -1,0 +1,1288 @@
+[
+  {
+    "id": "P121",
+    "title": "Adaptive Multi-Tiered Intraday Load Forecasting Strategy with Real-Time Error Correction",
+    "authors": [
+      "A. Selakov",
+      "Z. Janković",
+      "A. Bošković",
+      "S. Turudić",
+      "Z. Pajić",
+      "S. Vukmirović"
+    ],
+    "venue": "Energies",
+    "year": 2026,
+    "url": "https://www.mdpi.com/1996-1073/19/4/953"
+  },
+  {
+    "id": "P128",
+    "title": "Machine Learning for Effluent Forecasting at a Full-Scale Municipal Wastewater Treatment Plant: Seasonal Performance Deterioration and the Decisive Role of Prediction Horizon",
+    "authors": [
+      "A. Vukmirović",
+      "N. Jovišić",
+      "S. Ilić",
+      "S. Vukmirović",
+      "M. Novaković Bežanović",
+      "I. Mihajlović"
+    ],
+    "venue": "Clean Technologies",
+    "year": 2026,
+    "selected": 2,
+    "url": "https://doi.org/10.3390/cleantechnol8050151"
+  },
+  {
+    "id": "P129",
+    "title": "PhaseDiff: Conditional Latent Diffusion for Multi-Phase Renal CT Synthesis",
+    "authors": [
+      "M. Škipina",
+      "J. Petković",
+      "V. Švenda",
+      "I. Šolić",
+      "S. Vukmirović",
+      "D. Ćulibrk"
+    ],
+    "venue": "International Conference on Smart and Sustainable Technologies (SpliTech)",
+    "year": 2026
+  },
+  {
+    "id": "P001",
+    "title": "Simulation of Cloud-native Microservices-based Architecture for Power Applications",
+    "authors": [
+      "S. Stoja",
+      "D. Čapko",
+      "B. Jelačić",
+      "S. Vukmirović",
+      "N. Nedić"
+    ],
+    "venue": "Advances in Electrical and Computer Engineering",
+    "year": 2026,
+    "selected": 3,
+    "url": "https://doi.org/10.4316/AECE.2026.01003"
+  },
+  {
+    "id": "P024",
+    "title": "A short survey of zk-Friendly Hash Functions",
+    "authors": [
+      "D. Čapko",
+      "J. Sekulić",
+      "A. Erdeljan",
+      "T. Grbić",
+      "K. Nenadić"
+    ],
+    "venue": "International Symposium INFOTEH-JAHORINA",
+    "year": 2025
+  },
+  {
+    "id": "P112",
+    "title": "A Zero-Knowledge Proof for the Syndrome Decoding Problem in the Lee Metric",
+    "authors": [
+      "M. Kovačević",
+      "T. Grbić",
+      "D. Čapko",
+      "N. Nedić",
+      "S. Vukmirović"
+    ],
+    "venue": "Transactions on Mathematical Cryptology",
+    "year": 2025
+  },
+  {
+    "id": "P002",
+    "title": "Cumulant Learning: Highly Accurate and Computationally Efficient Load Pattern Recognition Method for Probabilistic STLF at the LV Level",
+    "authors": [
+      "I. Manojlović",
+      "G. Švenda",
+      "A. Erdeljan",
+      "M. Gavrić",
+      "D. Čapko"
+    ],
+    "venue": "IEEE Transactions on Smart Grid",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TSG.2024.3481894"
+  },
+  {
+    "id": "P003",
+    "title": "Notes on Conditional Entropy and Commitment Capacity",
+    "authors": [
+      "N. Nedić",
+      "M. Kovačević",
+      "D. Čapko",
+      "S. Vukmirović"
+    ],
+    "venue": "Probability and Mathematical Statistics",
+    "year": 2025,
+    "url": "https://doi.org/10.37190/0208-4147.00246",
+    "selected": 6
+  },
+  {
+    "id": "P113",
+    "title": "Statistical tools for municipal wastewater treatment plant efficiency evaluation",
+    "authors": [
+      "A. Vukmirović",
+      "B. Obrovski",
+      "S. Vukmirović",
+      "J. Radić",
+      "I. Mihajlović"
+    ],
+    "venue": "International Journal of Environmental Science and Technology",
+    "year": 2025
+  },
+  {
+    "id": "P026",
+    "title": "Cross-chain General Message Passing Protocol via Eternal Bridge",
+    "authors": [
+      "A. Mitrović",
+      "M. Dalčeković",
+      "D. Čapko",
+      "S. Vukmirović",
+      "N. Nedić"
+    ],
+    "venue": "Telecommunications Forum (TELFOR)",
+    "year": 2023,
+    "url": "https://www.researchgate.net/publication/377072249_Cross-chain_General_Message_Passing_Protocol_via_Eternal_Bridge"
+  },
+  {
+    "id": "P005",
+    "title": "Fighting Insider Threats, with Zero-Trust in Microservice-based, Smart Grid OT Systems",
+    "authors": [
+      "M. Stanojević",
+      "D. Čapko",
+      "I. Lendak",
+      "S. Stoja",
+      "B. Jelačić"
+    ],
+    "venue": "Acta Polytechnica Hungarica",
+    "year": 2023,
+    "selected": 4,
+    "url": "https://doi.org/10.12700/APH.20.6.2023.6.13"
+  },
+  {
+    "id": "P006",
+    "title": "The Proposal of New Ethereum Request for Comments for Supporting Fractional Ownership of Non-Fungible Tokens",
+    "authors": [
+      "M. Stefanović",
+      "Đ. Pržulj",
+      "D. Stefanović",
+      "S. Ristić",
+      "D. Čapko"
+    ],
+    "venue": "Computer Science and Information Systems",
+    "year": 2023,
+    "url": "https://www.comsis.org/archive.php?show=ppr881-2301",
+    "selected": 5
+  },
+  {
+    "id": "P004",
+    "title": "Ultrasound assessment of cervical status compared to the Bishop score-predicting the success of labor induction using a machine learning-based model",
+    "authors": [
+      "A. Krsman",
+      "Z. Grujić",
+      "D. Čapko",
+      "Đ. Dragutinović",
+      "B. Baturan",
+      "A. Nikolić",
+      "K. Antić-Trifunović",
+      "I. Dickov"
+    ],
+    "venue": "European Review for Medical and Pharmacological Sciences",
+    "year": 2023
+  },
+  {
+    "id": "P114",
+    "title": "3D vehicle pose estimation from an image using geometry",
+    "authors": [
+      "N. Stojanović",
+      "V. Pantić",
+      "V. Damjanović",
+      "S. Vukmirović"
+    ],
+    "venue": "International Symposium INFOTEH-JAHORINA",
+    "year": 2022
+  },
+  {
+    "id": "P027",
+    "title": "Automatic Recognition of Personal Data in Textual Documents",
+    "authors": [
+      "Đ. Dragutinović",
+      "D. Čapko",
+      "M. Marković",
+      "S. Gostojić"
+    ],
+    "venue": "International Conference on Information Science and Technology (ICIST)",
+    "year": 2022
+  },
+  {
+    "id": "P029",
+    "title": "Development of a Blockchain-Based Application for Digital Certificates in Education",
+    "authors": [
+      "S. Nikolić",
+      "S. Matić",
+      "D. Čapko",
+      "S. Vukmirović",
+      "N. Nedić"
+    ],
+    "venue": "Telecommunications Forum (TELFOR)",
+    "year": 2022
+  },
+  {
+    "id": "P028",
+    "title": "State of the Art of Zero-Knowledge Proofs in Blockchain",
+    "authors": [
+      "D. Čapko",
+      "S. Vukmirović",
+      "N. Nedić"
+    ],
+    "venue": "Telecommunications Forum (TELFOR)",
+    "year": 2022,
+    "url": "https://ieeexplore.ieee.org/document/9983760/"
+  },
+  {
+    "id": "P098",
+    "title": "Automatic emotion detection as a teaching aid in online knowledge assessment",
+    "authors": [
+      "V. Ilić",
+      "Đ. Batić",
+      "M. Mirković",
+      "S. Vukmirović",
+      "D. Ćulibrk",
+      "G. Bosakov",
+      "I. Popović"
+    ],
+    "venue": "International Symposium INFOTEH-JAHORINA",
+    "year": 2021
+  },
+  {
+    "id": "P007",
+    "title": "Hierarchical Multiresolution Representation of Streaming Time Series",
+    "authors": [
+      "I. Manojlović",
+      "G. Švenda",
+      "A. Erdeljan",
+      "M. Gavrić",
+      "D. Čapko"
+    ],
+    "venue": "Big Data Research",
+    "year": 2021
+  },
+  {
+    "id": "P099",
+    "title": "Parking occupancy prediction using computer vision with location awareness",
+    "authors": [
+      "N. Stojanović",
+      "V. Damjanović",
+      "S. Vukmirović"
+    ],
+    "venue": "International Symposium INFOTEH-JAHORINA",
+    "year": 2021
+  },
+  {
+    "id": "P091",
+    "title": "Procedure for creating custom multiple linear regression based short term load forecasting models by using genetic algorithm optimization",
+    "authors": [
+      "S. A. Ilić",
+      "A. Ž. Selakov",
+      "S. M. Vukmirović"
+    ],
+    "venue": "Thermal Science",
+    "year": 2021
+  },
+  {
+    "id": "P095",
+    "title": "Automatic speech recognition and natural language understanding for emotion detection in multi-party conversations",
+    "authors": [
+      "I. Popović",
+      "D. Ćulibrk",
+      "M. Mirković",
+      "S. Vukmirović"
+    ],
+    "venue": "International Workshop on Multimodal Conversational AI (MuCAI)",
+    "year": 2020,
+    "url": "https://doi.org/10.1145/3423325.3423737"
+  },
+  {
+    "id": "P030",
+    "title": "Optimization of the number of active servers and break schedule: A case study",
+    "authors": [
+      "D. Čapko",
+      "S. Medić",
+      "N. Stojaković",
+      "T. Grbić"
+    ],
+    "venue": "International Scientific Conference on Industrial Systems",
+    "year": 2020
+  },
+  {
+    "id": "P156",
+    "title": "Toolbox for Azure Kinect COTS Device to be Used in Automatic Screening of Idiopathic Scoliosis",
+    "authors": [
+      "D. Dimitrijević",
+      "V. Todorović",
+      "N. Nedić",
+      "I. Zečević",
+      "S. Nedevschi"
+    ],
+    "venue": "WorldCIST · Advances in Intelligent Systems and Computing",
+    "year": 2020
+  },
+  {
+    "id": "P008",
+    "title": "A novel approach to real-time modelling of the district heating substation system using LabVIEW",
+    "authors": [
+      "S. Lazarević",
+      "V. Čongradac",
+      "A. Anđelković",
+      "D. Čapko",
+      "Ž. Kanović"
+    ],
+    "venue": "Journal of Cleaner Production",
+    "year": 2019
+  },
+  {
+    "id": "P031",
+    "title": "Incident simulator for ADMS performance testing",
+    "authors": [
+      "N. Stojaković",
+      "M. Stanojević",
+      "D. Čapko",
+      "T. Grbić"
+    ],
+    "venue": "International Conference on Electrical, Electronic and Computing Engineering (IcETRAN)",
+    "year": 2019
+  },
+  {
+    "id": "P032",
+    "title": "Mathematical Model of Queue Size in a Postal Network Unit with Variable Number of Servers",
+    "authors": [
+      "S. Medić",
+      "N. Stojaković",
+      "D. Čapko",
+      "N. Duraković",
+      "T. Grbić"
+    ],
+    "venue": "IEEE International Symposium on Intelligent Systems and Informatics (SISY)",
+    "year": 2019
+  },
+  {
+    "id": "P153",
+    "title": "A Comparison of DMS Workflows Scheduling Concepts",
+    "authors": [
+      "N. Nedić",
+      "G. Švenda"
+    ],
+    "venue": "Information Technology and Control",
+    "year": 2018
+  },
+  {
+    "id": "P009",
+    "title": "Accelerating performance in critical topology analysis of distribution management system process by switching from monolithic to microservices",
+    "authors": [
+      "S. Stoja",
+      "S. Vukmirović",
+      "N. Dalčeković",
+      "D. Čapko",
+      "B. Jelačić"
+    ],
+    "venue": "Revue Roumaine des Sciences Techniques – Électrotechnique et Énergétique",
+    "year": 2018
+  },
+  {
+    "id": "P033",
+    "title": "Parallelization of generalized particle swarm optimization algorithm",
+    "authors": [
+      "V. Pavković",
+      "M. Rapaić",
+      "Z. Jeličić",
+      "D. Čapko",
+      "A. Erdeljan"
+    ],
+    "venue": "International Conference on Electrical, Electronic and Computing Engineering (IcETRAN)",
+    "year": 2018
+  },
+  {
+    "id": "P103",
+    "title": "Combining real-time processing streams to enable demand response in smart grids",
+    "authors": [
+      "I. Kovačević",
+      "A. Erdeljan",
+      "S. Vukmirović",
+      "N. Dalčeković",
+      "J. Stankovski"
+    ],
+    "venue": "International Symposium on Networks, Computers and Communications (ISNCC)",
+    "year": 2017,
+    "url": "https://doi.org/10.1109/ISNCC.2017.8072020"
+  },
+  {
+    "id": "P090",
+    "title": "Enabling the IoT paradigm through multi-tenancy supported by scalable data acquisition layer",
+    "authors": [
+      "N. Dalčeković",
+      "S. Vukmirović",
+      "S. Stoja",
+      "N. Milošević"
+    ],
+    "venue": "Annals of Telecommunications",
+    "year": 2017
+  },
+  {
+    "id": "P010",
+    "title": "Load Balancing of Large Distribution Network Model Calculations",
+    "authors": [
+      "L. Martinović",
+      "D. Čapko",
+      "A. Erdeljan"
+    ],
+    "venue": "Advances in Electrical and Computer Engineering",
+    "year": 2017
+  },
+  {
+    "id": "P034",
+    "title": "Modeling power system data using NoSQL database",
+    "authors": [
+      "V. Pavković",
+      "D. Čapko",
+      "S. Vukmirović",
+      "A. Erdeljan"
+    ],
+    "venue": "Telecommunications Forum (TELFOR)",
+    "year": 2017
+  },
+  {
+    "id": "P096",
+    "title": "Providing flexible software as a service for smart grid by relying on big data platforms",
+    "authors": [
+      "N. Dalčeković",
+      "S. Vukmirović",
+      "I. Kovačević",
+      "J. Stankovski"
+    ],
+    "venue": "International Symposium on Networks, Computers and Communications (ISNCC)",
+    "year": 2017
+  },
+  {
+    "id": "P154",
+    "title": "Automatic idiopathic scoliosis screening using low-cost commodity sensors",
+    "authors": [
+      "D. Dimitrijević",
+      "Đ. Obradović",
+      "N. Nedić",
+      "I. Luković"
+    ],
+    "venue": "Journal of Intelligent & Fuzzy Systems",
+    "year": 2016
+  },
+  {
+    "id": "P036",
+    "title": "Architecture of Real-Time Database in Cloud Environment for Distributed Systems",
+    "authors": [
+      "S. Stoja",
+      "S. Vukmirović",
+      "B. Jelačić",
+      "D. Čapko",
+      "N. Dalčeković"
+    ],
+    "venue": "International Conference on Artificial Intelligence, Modelling and Simulation (AIMS)",
+    "year": 2014
+  },
+  {
+    "id": "P011",
+    "title": "Distributed PSO Algorithm for Data Model Partitioning in Power Distribution Systems",
+    "authors": [
+      "A. Erdeljan",
+      "D. Čapko",
+      "S. Vukmirović",
+      "D. Bojanić",
+      "V. Čongradac"
+    ],
+    "venue": "Journal of Applied Research and Technology",
+    "year": 2014
+  },
+  {
+    "id": "P035",
+    "title": "Estimation methods of calculations complexity in distribution management systems",
+    "authors": [
+      "L. Martinović",
+      "D. Čapko",
+      "A. Erdeljan"
+    ],
+    "venue": "IEEE International Symposium on Computational Intelligence and Informatics (CINTI)",
+    "year": 2014
+  },
+  {
+    "id": "P157",
+    "title": "Prototype Implementation of a Scalable Real-Time Dynamic Carpooling and Ride-Sharing Application",
+    "authors": [
+      "D. Dimitrijević",
+      "V. Dimitrieski",
+      "N. Nedić"
+    ],
+    "venue": "Informatica",
+    "year": 2014
+  },
+  {
+    "id": "P092",
+    "title": "Rule base reasoning in the knowledge-based mould design system",
+    "authors": [
+      "M. Hadžistević",
+      "I. Matin",
+      "J. Hodolič",
+      "Đ. Vukelić",
+      "S. Vukmirović",
+      "D. Godec",
+      "B. Nedić"
+    ],
+    "venue": "Tehnički vjesnik",
+    "year": 2014,
+    "url": "https://hrcak.srce.hr/index.php/en/clanak/190755"
+  },
+  {
+    "id": "P109",
+    "title": "A software infrastructure for distributed data models in Cloud",
+    "authors": [
+      "B. Jelačić",
+      "S. Vukmirović",
+      "S. Stoja"
+    ],
+    "venue": "Telecommunications Forum (TELFOR)",
+    "year": 2013
+  },
+  {
+    "id": "P145",
+    "title": "Comparative analysis of temperature and load time series influence on short-term load forecasting",
+    "authors": [
+      "S. Ilić",
+      "S. Vukmirović",
+      "A. Selakov"
+    ],
+    "venue": "Journal on Processing and Energy in Agriculture",
+    "year": 2013
+  },
+  {
+    "id": "P037",
+    "title": "Electric power distribution system visualization with graph partitioning",
+    "authors": [
+      "I. Lendak",
+      "A. Erdeljan",
+      "D. Čapko",
+      "N. Kovačev"
+    ],
+    "venue": "IEEE AFRICON",
+    "year": 2013
+  },
+  {
+    "id": "P077",
+    "title": "Role-based access control model supporting regional division in smart grid system",
+    "authors": [
+      "D. Rosić",
+      "U. Novak",
+      "S. Vukmirović"
+    ],
+    "venue": "International Conference on Computational Intelligence, Communication Systems and Networks (CICSyN)",
+    "year": 2013,
+    "url": "https://doi.org/10.1109/CICSYN.2013.59"
+  },
+  {
+    "id": "P038",
+    "title": "Short-Term Load Forecasting in Large Scale Electrical Utility Using Artificial Neural Network",
+    "authors": [
+      "S. Ilić",
+      "S. Kovačević",
+      "D. Čapko",
+      "A. Erdeljan"
+    ],
+    "venue": "ETRAN Conference",
+    "year": 2013
+  },
+  {
+    "id": "P084",
+    "title": "Short-term load forecasting in large scale electrical utility using artificial neural network",
+    "authors": [
+      "S. Ilić",
+      "A. Selakov",
+      "S. Vukmirović",
+      "A. Erdeljan",
+      "F. Kulić"
+    ],
+    "venue": "Journal of Scientific & Industrial Research",
+    "year": 2013
+  },
+  {
+    "id": "P152",
+    "title": "Workflow Management System for DMS",
+    "authors": [
+      "N. Nedić",
+      "G. Švenda"
+    ],
+    "venue": "Information Technology and Control",
+    "year": 2013
+  },
+  {
+    "id": "P082",
+    "title": "A comparative analysis of SVM and ANN based hybrid model for short term load forecasting",
+    "authors": [
+      "A. Selakov",
+      "S. Ilić",
+      "S. Vukmirović",
+      "F. Kulić",
+      "A. Erdeljan",
+      "Z. Gorečan"
+    ],
+    "venue": "IEEE PES Transmission and Distribution Conference and Exposition",
+    "year": 2012
+  },
+  {
+    "id": "P013",
+    "title": "Dynamic Repartitioning of Large Data Model in Distribution Management Systems",
+    "authors": [
+      "D. Čapko",
+      "A. Erdeljan",
+      "G. Švenda",
+      "M. Popović"
+    ],
+    "venue": "Elektronika ir Elektrotechnika",
+    "year": 2012,
+    "url": "https://eejournal.ktu.lt/index.php/elt/article/view/1461"
+  },
+  {
+    "id": "P012",
+    "title": "Algorithm for blinds control based on the optimization of blind tilt angle using a genetic algorithm and fuzzy logic",
+    "authors": [
+      "V. Čongradac",
+      "D. Bojanić",
+      "D. Čapko"
+    ],
+    "venue": "Solar Energy",
+    "year": 2012
+  },
+  {
+    "id": "P100",
+    "title": "Client side internet technologies in critical infrastructure systems",
+    "authors": [
+      "I. Lendak",
+      "N. Ivancevic",
+      "S. Vukmirović",
+      "E. Varga",
+      "K. Nenadić",
+      "A. Erdeljan"
+    ],
+    "venue": "International Journal of Computers Communications & Control",
+    "year": 2012
+  },
+  {
+    "id": "P078",
+    "title": "Hybrid Artificial Neural Network System for Short-Term Load Forecasting",
+    "authors": [
+      "S. A. Ilić",
+      "S. M. Vukmirović",
+      "A. M. Erdeljan",
+      "F. J. Kulić"
+    ],
+    "venue": "Thermal Science",
+    "year": 2012,
+    "selected": 1,
+    "url": "https://doi.org/10.2298/TSCI120130073I"
+  },
+  {
+    "id": "P146",
+    "title": "Importance and Value of Predictive Approach for Boiler Operating Performance Improvement",
+    "authors": [
+      "M. Kljajić",
+      "D. Gvozdenac",
+      "S. Vukmirović"
+    ],
+    "venue": "EXPRES",
+    "year": 2012
+  },
+  {
+    "id": "P014",
+    "title": "Optimal Workflow Scheduling in Critical Infrastructure Systems with Neural Networks",
+    "authors": [
+      "S. Vukmirović",
+      "A. Erdeljan",
+      "I. Lendak",
+      "D. Čapko"
+    ],
+    "venue": "Journal of Applied Research and Technology",
+    "year": 2012,
+    "url": "https://www.scielo.org.mx/j/jart/a/zhMVykQ45sBjjJLdqjmft6z/?lang=en"
+  },
+  {
+    "id": "P015",
+    "title": "Unifying the Common Information Model (CIM)",
+    "authors": [
+      "S. Vukmirović",
+      "A. Erdeljan",
+      "I. Lendak",
+      "D. Čapko"
+    ],
+    "venue": "Revue Roumaine des Sciences Techniques – Électrotechnique et Énergétique",
+    "year": 2012
+  },
+  {
+    "id": "P076",
+    "title": "Use of neural networks for modeling and predicting boiler’s operating performance",
+    "authors": [
+      "M. Kljajić",
+      "D. Gvozdenac",
+      "S. Vukmirović"
+    ],
+    "venue": "Energy",
+    "year": 2012
+  },
+  {
+    "id": "P116",
+    "title": "Virtual metering for Virtual PHEV aggregation",
+    "authors": [
+      "S. Luković",
+      "I. Kaitovic",
+      "S. Vukmirović",
+      "A. Erdeljan"
+    ],
+    "venue": "IEEE Mediterranean Electrotechnical Conference (MELECON)",
+    "year": 2012
+  },
+  {
+    "id": "P018",
+    "title": "A Hybrid Genetic Algorithm for Partitioning of Data Model in Distribution Management Systems",
+    "authors": [
+      "D. Čapko",
+      "A. Erdeljan",
+      "S. Vukmirović",
+      "I. Lendak"
+    ],
+    "venue": "Information Technology and Control",
+    "year": 2011
+  },
+  {
+    "id": "P040",
+    "title": "Adaptive Learning Optimization for Hybrid System in Short-Term Load Forecasting",
+    "authors": [
+      "S. Ilić",
+      "A. Erdeljan",
+      "S. Vukmirović",
+      "D. Čapko"
+    ],
+    "venue": "ETRAN Conference",
+    "year": 2011
+  },
+  {
+    "id": "P019",
+    "title": "An Optimal Initial Partitioning of Large Datasets in Utility Management Systems",
+    "authors": [
+      "D. Čapko",
+      "A. Erdeljan",
+      "M. Popović",
+      "G. Švenda"
+    ],
+    "venue": "Advances in Electrical and Computer Engineering",
+    "year": 2011
+  },
+  {
+    "id": "P041",
+    "title": "Application of a Diffusion Algorithm for Dynamic Repartitioning of the Power Distribution Network Model (in Serbian)",
+    "authors": [
+      "D. Čapko",
+      "A. Erdeljan",
+      "I. Lendak",
+      "S. Ilić"
+    ],
+    "venue": "ETRAN Conference",
+    "year": 2011
+  },
+  {
+    "id": "P039",
+    "title": "Multilevel algorithm for data model partitioning in power distribution networks",
+    "authors": [
+      "D. Čapko",
+      "A. Erdeljan",
+      "S. Vukmirović",
+      "I. Lendak"
+    ],
+    "venue": "International Symposium on Power Electronics",
+    "year": 2011
+  },
+  {
+    "id": "P017",
+    "title": "Optimization of workflow scheduling in Utility Management System with hierarchical neural network",
+    "authors": [
+      "S. Vukmirović",
+      "A. Erdeljan",
+      "D. Čapko",
+      "I. Lendak",
+      "N. Nedić"
+    ],
+    "venue": "International Journal of Computational Intelligence Systems",
+    "year": 2011
+  },
+  {
+    "id": "P075",
+    "title": "Using ANN model to determine future waste characteristics in order to achieve specific waste management targets – case study of Serbia",
+    "authors": [
+      "B. Batinić",
+      "S. Vukmirović",
+      "G. Vujić",
+      "N. Stanisavljević",
+      "D. Ubavin",
+      "G. Vukmirović"
+    ],
+    "venue": "Journal of Scientific & Industrial Research",
+    "year": 2011
+  },
+  {
+    "id": "P020",
+    "title": "A Genetic Algorithm Approach for Utility Management System Workflow Scheduling",
+    "authors": [
+      "N. Nedić",
+      "S. Vukmirović",
+      "A. Erdeljan",
+      "I. Lendak",
+      "D. Čapko"
+    ],
+    "venue": "Information Technology and Control",
+    "year": 2010,
+    "url": "https://itc.ktu.lt/index.php/ITC/article/view/12387/18322"
+  },
+  {
+    "id": "P021",
+    "title": "A novel software architecture for Smart Metering systems",
+    "authors": [
+      "S. Vukmirović",
+      "A. Erdeljan",
+      "I. Lendak",
+      "D. Čapko"
+    ],
+    "venue": "Journal of Scientific & Industrial Research",
+    "year": 2010
+  },
+  {
+    "id": "P085",
+    "title": "A smart metering architecture as a step towards smart grid realization",
+    "authors": [
+      "S. Vukmirović",
+      "A. Erdeljan",
+      "F. Kulić",
+      "S. Luković"
+    ],
+    "venue": "IEEE International Energy Conference",
+    "year": 2010
+  },
+  {
+    "id": "P097",
+    "title": "A solution for CIM based integration of Meter Data Management in Control Center of a power system",
+    "authors": [
+      "S. Vukmirović",
+      "A. Erdeljan",
+      "F. Kulić",
+      "S. Luković"
+    ],
+    "venue": "IEEE Workshop on Environmental, Energy, and Structural Monitoring Systems (EESMS)",
+    "year": 2010
+  },
+  {
+    "id": "P045",
+    "title": "Adaptive Neural Network Workflow Management for Utility Management Systems",
+    "authors": [
+      "S. Vukmirović",
+      "A. Erdeljan",
+      "I. Lendak",
+      "D. Čapko",
+      "N. Nedić"
+    ],
+    "venue": "Symposium on Neural Network Applications in Electrical Engineering (NEUREL)",
+    "year": 2010,
+    "url": "https://ieeexplore.ieee.org/document/5644102/"
+  },
+  {
+    "id": "P044",
+    "title": "Algorithms in electric power system one-line diagram creation",
+    "authors": [
+      "I. Lendak",
+      "A. Erdeljan",
+      "D. Čapko",
+      "S. Vukmirović"
+    ],
+    "venue": "IEEE International Conference on Systems, Man, and Cybernetics",
+    "year": 2010
+  },
+  {
+    "id": "P148",
+    "title": "An enhanced workflow management for Utility Management Systems",
+    "authors": [
+      "S. Vukmirović",
+      "A. Erdeljan",
+      "F. Kulić",
+      "S. Luković"
+    ],
+    "venue": "International Congress on Ultra Modern Telecommunications and Control Systems (ICUMT)",
+    "year": 2010,
+    "url": "https://doi.org/10.1109/ICUMT.2010.5676601"
+  },
+  {
+    "id": "P046",
+    "title": "An Optimal Relationship-Based Partitioning of Large Datasets",
+    "authors": [
+      "D. Čapko",
+      "A. Erdeljan",
+      "M. Popović",
+      "G. Švenda"
+    ],
+    "venue": "Advances in Databases and Information Systems (ADBIS)",
+    "year": 2010
+  },
+  {
+    "id": "P043",
+    "title": "Electric Power System One-Line Diagram Generation with Genetic Algorithm",
+    "authors": [
+      "I. Lendak",
+      "M. Póth",
+      "D. Čapko",
+      "S. Vukmirović",
+      "A. Erdeljan"
+    ],
+    "venue": "IEEE International Symposium on Intelligent Systems and Informatics (SISY)",
+    "year": 2010
+  },
+  {
+    "id": "P088",
+    "title": "Experimental and artificial neural network approach for forecasting of traffic air pollution in urban areas: the case of Subotica",
+    "authors": [
+      "B. Vujić",
+      "S. Vukmirović",
+      "G. Vujić",
+      "N. Jovičić",
+      "G. Jovičić",
+      "M. Babić"
+    ],
+    "venue": "Thermal Science",
+    "year": 2010
+  },
+  {
+    "id": "P048",
+    "title": "Graph drawing algorithms in electric power system one line diagram creation",
+    "authors": [
+      "I. Lendak",
+      "D. Čapko",
+      "S. Vukmirović",
+      "A. Erdeljan"
+    ],
+    "venue": "ETRAN Conference",
+    "year": 2010
+  },
+  {
+    "id": "P111",
+    "title": "Hierarchical neural model for workflow scheduling in utility management systems",
+    "authors": [
+      "S. Vukmirović",
+      "A. Erdeljan",
+      "I. Lendak",
+      "N. Nedić"
+    ],
+    "venue": "International Workshop on Soft Computing Applications (SOFA)",
+    "year": 2010
+  },
+  {
+    "id": "P149",
+    "title": "Neural Network Workflow Scheduling for Large Scale Utility Management Systems",
+    "authors": [
+      "S. Vukmirović",
+      "A. Erdeljan",
+      "I. Lendak",
+      "N. Nedić"
+    ],
+    "venue": "IEEE International Conference on Systems, Man, and Cybernetics",
+    "year": 2010,
+    "url": "https://doi.org/10.1109/ICSMC.2010.5641990"
+  },
+  {
+    "id": "P047",
+    "title": "Optimization of Multi-Layer Process PID and Fuzzy Controller Parameters using Genetic Algorithms",
+    "authors": [
+      "S. Ilić",
+      "D. Čapko",
+      "V. Bugarski"
+    ],
+    "venue": "ETRAN Conference",
+    "year": 2010
+  },
+  {
+    "id": "P049",
+    "title": "Optimizing power system one-line diagram creation",
+    "authors": [
+      "I. Lendak",
+      "A. Erdeljan",
+      "D. Čapko",
+      "S. Vukmirović"
+    ],
+    "venue": "Regional Conference on Industrial Energy and Environmental Protection (IEEP)",
+    "year": 2010
+  },
+  {
+    "id": "P050",
+    "title": "Smart Metering architecture for power distribution efficiency",
+    "authors": [
+      "S. Vukmirović",
+      "A. Erdeljan",
+      "D. Čapko",
+      "I. Lendak"
+    ],
+    "venue": "Regional Conference on Industrial Energy and Environmental Protection (IEEP)",
+    "year": 2010
+  },
+  {
+    "id": "P081",
+    "title": "Software architecture for smart metering systems with virtual power plant",
+    "authors": [
+      "S. Vukmirović",
+      "A. Erdeljan",
+      "F. Kulić",
+      "S. Luković"
+    ],
+    "venue": "IEEE Mediterranean Electrotechnical Conference (MELECON)",
+    "year": 2010
+  },
+  {
+    "id": "P042",
+    "title": "Using genetic algorithm for power distribution network partitioning",
+    "authors": [
+      "D. Čapko",
+      "A. Erdeljan",
+      "S. Vukmirović",
+      "I. Lendak"
+    ],
+    "venue": "Regional Conference on Industrial Energy and Environmental Protection (IEEP)",
+    "year": 2010
+  },
+  {
+    "id": "P052",
+    "title": "Access to the Power System Data Model via Web Services (in Serbian)",
+    "authors": [
+      "N. Nedić",
+      "A. Erdeljan",
+      "I. Lendak",
+      "D. Čapko"
+    ],
+    "venue": "ETRAN Conference",
+    "year": 2009
+  },
+  {
+    "id": "P151",
+    "title": "Algorithm for assessing connectivity in power system software models",
+    "authors": [
+      "I. Lendak",
+      "A. Erdeljan",
+      "S. Vukmirović"
+    ],
+    "venue": "Annals of DAAAM & Proceedings",
+    "year": 2009
+  },
+  {
+    "id": "P051",
+    "title": "Application of the PSO Algorithm to Graph Partitioning (in Serbian)",
+    "authors": [
+      "D. Čapko",
+      "A. Erdeljan",
+      "I. Lendak"
+    ],
+    "venue": "Telecommunications Forum (TELFOR)",
+    "year": 2009
+  },
+  {
+    "id": "P053",
+    "title": "Applicability Analysis of the IEC 61970-301 Common Information Model in Water Distribution Systems",
+    "authors": [
+      "A. Erdeljan",
+      "I. Lendak",
+      "D. Čapko"
+    ],
+    "venue": "International Conference on Planning and Management of Water Resources Systems",
+    "year": 2008
+  },
+  {
+    "id": "P118",
+    "title": "Generic data conversion based on IEC’s Generic Data Access",
+    "authors": [
+      "I. Lendak",
+      "A. Erdeljan",
+      "S. Vukmirović"
+    ],
+    "venue": "Annals of DAAAM & Proceedings",
+    "year": 2008
+  },
+  {
+    "id": "P058",
+    "title": "Analysis of the Application of DAF and GDA Specifications for Access to the UMS Object Model (in Serbian)",
+    "authors": [
+      "A. Erdeljan",
+      "D. Čapko"
+    ],
+    "venue": "ETRAN Conference",
+    "year": 2007
+  },
+  {
+    "id": "P057",
+    "title": "Consideration and Application of Different Approaches to Groundwater Modeling and Simulation (in Serbian)",
+    "authors": [
+      "D. Čapko",
+      "S. Mihajlović",
+      "S. Vukmirović",
+      "Ž. Kanović"
+    ],
+    "venue": "ETRAN Conference",
+    "year": 2007
+  },
+  {
+    "id": "P022",
+    "title": "Optimization of the Operation of Variable-Speed Pumps in a Water Supply System (in Serbian)",
+    "authors": [
+      "Ž. Kanović",
+      "A. Erdeljan",
+      "Z. Jeličić",
+      "D. Čapko"
+    ],
+    "venue": "Voda i sanitarna tehnika",
+    "year": 2007
+  },
+  {
+    "id": "P023",
+    "title": "Otvorena softverska arhitektura za modeliranje, simulaciju i upravljanje distributivnim vodovodnim sistemima",
+    "authors": [
+      "A. Erdeljan",
+      "I. Lendak",
+      "S. Vukmirović",
+      "D. Čapko"
+    ],
+    "venue": "Vodoprivreda",
+    "year": 2007
+  },
+  {
+    "id": "P060",
+    "title": "Optimization of Pump Operation in a Water Supply System Using a Genetic Algorithm (in Serbian)",
+    "authors": [
+      "Ž. Kanović",
+      "D. Čapko",
+      "A. Erdeljan"
+    ],
+    "venue": "ETRAN Conference",
+    "year": 2006
+  },
+  {
+    "id": "P059",
+    "title": "Software for Modeling, Simulation, Control and Analysis of the Distribution Network of a Water Supply System Using Epanet (in Serbian)",
+    "authors": [
+      "D. Čapko",
+      "Ž. Kanović",
+      "V. Čongradac"
+    ],
+    "venue": "ETRAN Conference",
+    "year": 2006
+  },
+  {
+    "id": "P061",
+    "title": "Client Side Architecture of a High Speed Data Access Server in Distribution Management Systems",
+    "authors": [
+      "A. Erdeljan",
+      "D. Popović",
+      "I. Lendak",
+      "D. Čapko"
+    ],
+    "venue": "International Symposium on Interdisciplinary Regional Research (ISIRR)",
+    "year": 2005
+  },
+  {
+    "id": "P066",
+    "title": "Simulation of Water Distribution Systems Using the MATLAB Software Package (in Serbian)",
+    "authors": [
+      "Ž. Kanović",
+      "A. Erdeljan",
+      "D. Čapko",
+      "V. Čongradac"
+    ],
+    "venue": "ETRAN Conference",
+    "year": 2005
+  },
+  {
+    "id": "P062",
+    "title": "The Solution of Redundancy Problem in Distributed Control Systems with Hot Backup of Data Access Server",
+    "authors": [
+      "D. Čapko",
+      "A. Erdeljan",
+      "D. Popović",
+      "I. Lendak"
+    ],
+    "venue": "International Symposium on Interdisciplinary Regional Research (ISIRR)",
+    "year": 2005
+  },
+  {
+    "id": "P126",
+    "title": "XLANG jezik za modelovanje poslovnih procesa",
+    "authors": [
+      "S. Vukmirović",
+      "M. Prokić",
+      "S. Malinović"
+    ],
+    "venue": "Strategijski menadžment",
+    "year": 2005
+  },
+  {
+    "id": "P067",
+    "title": "Dual OPC Data Access Servers in Supervisory Control Systems (in Serbian)",
+    "authors": [
+      "D. Čapko",
+      "A. Erdeljan"
+    ],
+    "venue": "Industrial Energy Conference",
+    "year": 2004
+  },
+  {
+    "id": "P119",
+    "title": "Realizacija OPC XML-DA mosta za povezivanje postojećih OPC DA servera i klijenata preko Interneta",
+    "authors": [
+      "S. Vukmirović",
+      "A. Erdeljan"
+    ],
+    "venue": "ETRAN Conference",
+    "year": 2004
+  },
+  {
+    "id": "P068",
+    "title": "Hot Standby of an OPC Data Access Server (in Serbian)",
+    "authors": [
+      "D. Čapko",
+      "A. Erdeljan"
+    ],
+    "venue": "ETRAN Conference",
+    "year": 2003
+  },
+  {
+    "id": "P070",
+    "title": "An OPC Data Access Server Designed for Large Number of Items",
+    "authors": [
+      "A. Erdeljan",
+      "N. Trninić",
+      "D. Čapko"
+    ],
+    "venue": "International Symposium on Interdisciplinary Regional Research (ISIRR)",
+    "year": 2002
+  },
+  {
+    "id": "P069",
+    "title": "Virtual analog computer Comdyna GP-6",
+    "authors": [
+      "D. Čapko",
+      "A. Erdeljan"
+    ],
+    "venue": "International Symposium on Interdisciplinary Regional Research (ISIRR)",
+    "year": 2002
+  },
+  {
+    "id": "P073",
+    "title": "OPC Data Access Server Concentrator (in Serbian)",
+    "authors": [
+      "A. Breznjak",
+      "A. Erdeljan",
+      "D. Čapko",
+      "D. Kopčanski"
+    ],
+    "venue": "ETRAN Conference",
+    "year": 2000
+  }
+]
