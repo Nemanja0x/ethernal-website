@@ -936,3 +936,11 @@ main :is(.studio-grid, .chapter:not(.chapter-split), .closing, .audit-expertise,
 @media(max-width:640px){
   .detail .closing.contact-row > .button {align-self:flex-start}
 }
+
+.site-header .brand { transition: color 180ms ease; }
+.site-header .brand img { transition: filter 180ms ease; }
+@media (hover: hover) {
+  .site-header .brand:hover { color: #d2beff; }
+  .site-header .brand:hover img { filter: brightness(1.2) drop-shadow(0 0 5px #9864ff66); }
+}
+.site-header .brand:focus-visible { outline: 2px solid #c39aff; outline-offset: 4px; border-radius: 4px; }
