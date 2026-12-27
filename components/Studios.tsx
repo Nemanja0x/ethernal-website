@@ -2,13 +2,13 @@ const studios = [
   {
     id: 'venture', name: 'Venture Studio', title: 'We build companies.',
     body: 'We turn ideas into products and build independent technology companies.',
-    link: 'Explore Venture Studio', subject: 'Venture Studio',
+    link: 'Explore Venture Studio',
     icon: 'M5 31 31 5M12 5h19v19M5 18V5h7M31 24v7H18'
   },
   {
     id: 'engineering', name: 'Engineering Studio', title: 'We engineer complex systems.',
     body: 'We design, build and secure complex systems alongside our partners.',
-    link: 'Explore Engineering Studio', subject: 'Engineering Studio',
+    link: 'Explore Engineering Studio',
     icon: 'M2 11 18 3l16 8-16 8zM2 18l16 8 16-8M2 25l16 8 16-8'
   }
 ];

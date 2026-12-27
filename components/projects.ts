@@ -1,6 +1,7 @@
 export const projects = [
   {
     technologies: ['Interoperability', 'Digital Assets', 'Financial Infrastructure'],
+    featured: { order: 1, summary: 'Connecting fragmented networks to enable seamless movement of digital assets.' },
     name: 'Skyline', logo: 'skyline.png', studio: 'Venture Studio', area: 'Interoperability',
     challenge: 'Moving assets between networks often takes several transfers, each with its own fees and delays.',
     solution: 'An interoperability layer for the digital currency and asset economy, designed to connect blockchain networks with the broader financial ecosystem.',
@@ -9,6 +10,7 @@ export const projects = [
   {
     contribution: "We’re developing a prototype that links events across systems. A new key, failed logins and an unexpected app request could trigger one alert.",
     technologies: ['AI agents', 'Threat detection', 'Event correlation'],
+    featured: { order: 2, summary: 'Using artificial intelligence to detect threats and uncover coordinated attacks.' },
     name: 'AI Defender', logo: 'ai-defender.svg', studio: 'Venture Studio', area: 'AI & Security',
     challenge: 'A single attack can look like harmless activity when each system sees only part of it.',
     solution: 'We’re building an AI security platform that connects clues across cloud services, apps and servers to flag coordinated attacks.',
@@ -17,6 +19,8 @@ export const projects = [
   {
     contribution: "The BIS Innovation Hub and its partners explored how banks could verify compliance before sending funds, without sharing sensitive customer data.",
     technologies: ['Payment systems', 'Zero-knowledge proofs', 'Secure computation'],
+    featured: { order: 3, summary: 'Simplifying cross-border payments through automated compliance verification.' },
+    contributionLabel: 'The Approach',
     name: 'Project Mandala', logo: 'bis.svg', studio: 'Engineering Studio', area: 'Cross-Border Payments',
     challenge: 'Banks must check different rules in each country, which can delay international payments.',
     solution: 'The Bank for International Settlements (BIS) and its partners are testing how to automate compliance checks before a payment goes through.',
@@ -122,3 +126,8 @@ export const projects = [
     url: 'https://flare.network/products/fassets',
   },
 ];
+
+// Home has its own ordering, independent of the full portfolio.
+export const featuredProjects = projects
+  .flatMap(({ featured, ...project }) => featured ? [{ ...project, ...featured }] : [])
+  .sort((a, b) => a.order - b.order);

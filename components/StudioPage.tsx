@@ -16,8 +16,29 @@ export function Block({id,label,title,children}:{id?:string,label:string,title:s
   </section>
 }
 
-export function List({rows}:{rows:string[][]}) {
-  return <ol>{rows.map(([name,desc],i)=><li key={name}><small>0{i+1}</small><div><h3>{name}</h3><p>{desc}</p></div></li>)}</ol>
+type Stage = {
+  name: string;
+  description: string;
+  icon: ReactNode;
+};
+
+export function ProcessSteps({ stages }: { stages: readonly Stage[] }) {
+  return (
+    <ol role="list">
+      {stages.map(({ name, description, icon }) => (
+        <li key={name}>
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            strokeWidth="1.5" strokeLinejoin="round" strokeLinecap="round" aria-hidden="true">
+            {icon}
+          </svg>
+          <div>
+            <h3>{name}</h3>
+            <p>{description}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+  );
 }
 
 export default function StudioPage({venture=false,children}:{venture?:boolean,children:ReactNode}) {

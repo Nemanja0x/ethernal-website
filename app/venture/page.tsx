@@ -1,4 +1,4 @@
-import StudioPage,{Block} from '@/components/StudioPage';
+import StudioPage, { Block, ProcessSteps } from '@/components/StudioPage';
 import ProjectLogo from '@/components/ProjectLogo';
 import { projects } from '@/components/projects';
 export const metadata={title:'Venture Studio | Ethernal'};
@@ -63,18 +63,7 @@ export default function Venture(){
     <section className="section-wrap chapter venture-process" id="how-we-build" aria-labelledby="build-heading">
       <p className="eyebrow">How we build</p>
       <h2 id="build-heading">From an idea to an independent company.</h2>
-      <ol role="list">
-        {stages.map(({name, description, icon}) => (
-          <li key={name}>
-            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              strokeWidth="1.5" strokeLinejoin="round" strokeLinecap="round" aria-hidden="true">{icon}</svg>
-            <div>
-              <h3>{name}</h3>
-              <p>{description}</p>
-            </div>
-          </li>
-        ))}
-      </ol>
+      <ProcessSteps stages={stages} />
     </section>
     <Block label="Why Ethernal" title="Engineers at the Founding Table">
       <p>Our ventures are built by university professors, researchers and senior engineers with decades of experience in mission-critical systems.</p>

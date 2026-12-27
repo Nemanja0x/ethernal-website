@@ -1,20 +1,25 @@
 import Image from 'next/image';
 import ProjectLogo from './ProjectLogo';
-import { projects } from './projects';
-import ExpertiseArt from './ExpertiseArt';
+import { featuredProjects } from './projects';
+import ExpertiseItems from './Expertise';
 
-const expertise = [
- {n:'01',title:'Distributed Systems',desc:'Resilient architectures, distributed platforms and high-performance infrastructure.'},
- {n:'02',title:'Artificial Intelligence',desc:'AI security, model fine-tuning and intelligent agents.'},
- {n:'03',title:'Blockchain Engineering',desc:'Protocol engineering, interoperability, execution environments and smart contracts.'},
- {n:'04',title:'Security & Audits',desc:'Security assessments, protocol and smart contract audits.'},
-];
-export function Expertise(){return <section className="content-section section-wrap" id="expertise"><p className="eyebrow">What we do</p><div className="section-heading"><div><h2>Our <span>Expertise</span></h2></div><p className="section-intro">The same engineers who build our ventures work alongside our partners.</p></div><div className="expertise-grid">{expertise.map((x,i)=><article className="expertise-item" key={x.n}><ExpertiseArt index={i}/><h3>{x.title}</h3><p>{x.desc}</p></article>)}</div><a className="expertise-link" href="/engineering#services">Explore our expertise <span className="action-icon" aria-hidden="true"></span></a></section>}
-const featuredSummaries: Record<string, string> = {
-  "Skyline": "Connecting fragmented networks to enable seamless movement of digital assets.",
-  "AI Defender": "Using artificial intelligence to detect threats and uncover coordinated attacks.",
-  "Project Mandala": "Simplifying cross-border payments through automated compliance verification.",
-};
+export function Expertise() {
+  return (
+    <section className="content-section section-wrap" id="expertise">
+      <p className="eyebrow">What we do</p>
+      <div className="section-heading">
+        <div><h2>Our <span>Expertise</span></h2></div>
+        <p className="section-intro">The same engineers who build our ventures work alongside our partners.</p>
+      </div>
+      <div className="expertise-grid">
+        <ExpertiseItems />
+      </div>
+      <a className="expertise-link" href="/engineering#services">
+        Explore our expertise <span className="action-icon" aria-hidden="true"></span>
+      </a>
+    </section>
+  );
+}
 
 export function Projects() {
   return (
@@ -28,14 +33,14 @@ export function Projects() {
           <a className="button button-outline browse-projects" href="/projects">View all projects <span className="action-icon" aria-hidden="true"></span></a>
         </div>
         <div className="project-grid">
-          {projects.slice(0, 3).map(p => (
+          {featuredProjects.map(p => (
             <a key={p.name} className="project-card" href={p.url} target="_blank"
               rel="noopener noreferrer" aria-label={p.name + ' (opens in a new tab)'}>
               <div className="project-topline">
                 <span>{p.studio}</span><span className="project-arrow action-icon" aria-hidden="true"></span>
               </div>
               <div className="featured-title"><div><h3>{p.name}</h3><span className="project-area">{p.area}</span></div><ProjectLogo file={p.logo}/></div>
-              <p className="featured-summary">{featuredSummaries[p.name] ?? p.solution}</p>
+              <p className="featured-summary">{p.summary}</p>
             </a>
           ))}
         </div>

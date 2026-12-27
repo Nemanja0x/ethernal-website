@@ -41,7 +41,7 @@ export default function Portfolio() {
             <ProjectLogo file={p.logo}/>
           </div>
           <div className="work-problem"><h3>The Challenge</h3><p>{p.challenge}</p></div>
-          <div><h3>{!p.contribution ? 'The Solution' : p.name === 'Project Mandala' ? 'The Approach' : 'Our Contribution'}</h3><p>{p.contribution ?? p.solution}</p></div>
+          <div><h3>{p.contributionLabel ?? (p.contribution ? 'Our Contribution' : 'The Solution')}</h3><p>{p.contribution ?? p.solution}</p></div>
           <ul aria-label="Technologies">{p.technologies.map(tag => <li key={tag}>{tag}</li>)}</ul>
           <a href={p.url} target="_blank" rel="noopener noreferrer" aria-label={`${p.linkLabel ?? 'Visit project'}: ${p.name} (opens in a new tab)`}>{p.linkLabel ?? 'Visit project'} <span className="action-icon" aria-hidden="true"></span></a>
         </article>

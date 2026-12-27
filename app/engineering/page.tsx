@@ -1,30 +1,7 @@
-import StudioPage from '@/components/StudioPage';
-import ExpertiseArt from '@/components/ExpertiseArt';
+import StudioPage, { ProcessSteps } from '@/components/StudioPage';
+import ExpertiseItems from '@/components/Expertise';
 
 export const metadata = { title: 'Engineering Studio | Ethernal' };
-
-const expertise = [
-  {
-    title: 'Distributed Systems',
-    skills: ['High-performance computing', 'Real-time data processing',
-      'Fault tolerance and high availability', 'Mission-critical infrastructure']
-  },
-  {
-    title: 'Artificial Intelligence',
-    skills: ['AI security', 'Model fine-tuning', 'AI agents and multi-agent systems',
-      'Enterprise AI integration']
-  },
-  {
-    title: 'Blockchain Engineering',
-    skills: ['Layer 1 and Layer 2 infrastructure', 'Consensus and execution engines',
-      'Cross-chain interoperability', 'Smart contracts and payments']
-  },
-  {
-    title: 'Security & Audits',
-    skills: ['Protocol and smart contract audits', 'AI security assessments',
-      'Architecture reviews', 'Threat modeling']
-  }
-];
 
 const stages = [
   {
@@ -55,28 +32,14 @@ export default function Engineering() {
       <p className="eyebrow">Our Expertise</p>
       <h2 id="engineering-heading">What We Engineer</h2>
       <div className="engineering-areas">
-        {expertise.map(({title, skills}, index) => (
-          <article key={title} className="expertise-item">
-            <ExpertiseArt index={index}/>
-            <h3>{title}</h3>
-            <ul role="list">{skills.map(skill => <li key={skill}>{skill}</li>)}</ul>
-          </article>
-        ))}
+        <ExpertiseItems detailed />
       </div>
       <a className="button button-outline" href="/projects#engineering">Explore engineering projects <span className="action-icon" aria-hidden="true"></span></a>
     </section>
     <section className="section-wrap chapter delivery-process" id="how-we-deliver" aria-labelledby="delivery-heading">
       <p className="eyebrow">Working Together</p>
       <h2 id="delivery-heading">How We Deliver</h2>
-      <ol role="list">
-        {stages.map(({name, description, icon}) => (
-          <li key={name}>
-            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              strokeWidth="1.5" strokeLinejoin="round" strokeLinecap="round" aria-hidden="true">{icon}</svg>
-            <div><h3>{name}</h3><p>{description}</p></div>
-          </li>
-        ))}
-      </ol>
+      <ProcessSteps stages={stages} />
     </section>
     <section className="section-wrap chapter engineering-audit" id="security" aria-labelledby="security-heading">
       <div>
