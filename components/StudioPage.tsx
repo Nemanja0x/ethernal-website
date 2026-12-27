@@ -9,8 +9,9 @@ export function Email({label}:{label:string}) {
 }
 
 export function Block({id,label,title,children}:{id?:string,label:string,title:string,children:ReactNode}) {
-  return <section id={id} className="section-wrap chapter">
-    <div><p className="eyebrow">{label}</p><h2>{title}</h2></div>
+  return <section id={id} className="section-wrap chapter chapter-split">
+    <p className="eyebrow">{label}</p>
+    <h2>{title}</h2>
     <div>{children}</div>
   </section>
 }

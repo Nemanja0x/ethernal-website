@@ -9,7 +9,7 @@ const expertise = [
  {n:'03',title:'Blockchain Engineering',desc:'Protocol engineering, interoperability, execution environments and smart contracts.'},
  {n:'04',title:'Security & Audits',desc:'Security assessments, protocol and smart contract audits.'},
 ];
-export function Expertise(){return <section className="content-section section-wrap" id="expertise"><div className="section-heading"><div><p className="eyebrow">What we do</p><h2>Our <span>Expertise</span></h2></div><p className="section-intro">The same engineers who build our ventures work alongside our partners.</p></div><div className="expertise-grid">{expertise.map((x,i)=><article className="expertise-item" key={x.n}><ExpertiseArt index={i}/><h3>{x.title}</h3><p>{x.desc}</p></article>)}</div><a className="expertise-link" href="/engineering#services">Explore our expertise <span className="action-icon" aria-hidden="true"></span></a></section>}
+export function Expertise(){return <section className="content-section section-wrap" id="expertise"><p className="eyebrow">What we do</p><div className="section-heading"><div><h2>Our <span>Expertise</span></h2></div><p className="section-intro">The same engineers who build our ventures work alongside our partners.</p></div><div className="expertise-grid">{expertise.map((x,i)=><article className="expertise-item" key={x.n}><ExpertiseArt index={i}/><h3>{x.title}</h3><p>{x.desc}</p></article>)}</div><a className="expertise-link" href="/engineering#services">Explore our expertise <span className="action-icon" aria-hidden="true"></span></a></section>}
 const featuredSummaries: Record<string, string> = {
   "Skyline": "Connecting fragmented networks to enable seamless movement of digital assets.",
   "AI Defender": "Using artificial intelligence to detect threats and uncover coordinated attacks.",
@@ -20,9 +20,9 @@ export function Projects() {
   return (
     <section className="projects-section" id="projects">
       <div className="section-wrap">
+        <p className="eyebrow">Selected projects</p>
         <div className="section-heading projects-heading">
           <div>
-            <p className="eyebrow">Selected projects</p>
             <h2>Real systems. <span>Real impact.</span></h2>
           </div>
           <a className="button button-outline browse-projects" href="/projects">View all projects <span className="action-icon" aria-hidden="true"></span></a>

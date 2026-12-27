@@ -153,8 +153,9 @@
 /* Editorial emphasis on research and the people behind Ethernal. */
 .about-page .about-research{grid-template-columns:minmax(0,.77fr) minmax(0,1.23fr);gap:clamp(32px,5vw,72px);padding-block:clamp(68px,9vw,120px)}
 .about-page .about-team{grid-template-columns:minmax(0,1.45fr) minmax(0,.78fr);gap:clamp(32px,5vw,72px);padding-block:clamp(80px,11vw,150px);width:min(1320px,calc(100% - 80px));background:radial-gradient(ellipse at 24% 45%,rgba(115,82,193,.08),transparent 65%)}
-.about-page .about-team > img{grid-column:1;grid-row:1;mask-image:none}
-.about-page .about-team > div{grid-column:2;grid-row:1}
+.about-page .about-team > .eyebrow{grid-column:1/-1}
+.about-page .about-team > img{grid-column:1;grid-row:2;mask-image:none}
+.about-page .about-team > div{grid-column:2;grid-row:2}
 .about-page .about-research > img{mask-image:none}
 .about-page .about-research h2{font-size:clamp(38px,4.2vw,60px);line-height:1.05;letter-spacing:-.05em}
 .about-page .about-team h2{font-size:clamp(48px,6.7vw,92px);line-height:1.03;letter-spacing:-.055em;margin-bottom:30px}
@@ -162,7 +163,7 @@
 .research-stat{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:30px}
 .research-stat strong{font-size:clamp(48px,5.1vw,72px);line-height:1;letter-spacing:-.06em;color:#b3a1ff;font-weight:600}
 .research-stat span{color:var(--muted);font-size:14px}
-@media(max-width:760px){.about-page .about-research,.about-page .about-team{grid-template-columns:1fr;width:calc(100% - 40px);padding-block:64px;gap:32px}.about-page .about-team > img{grid-column:1;grid-row:2}.about-page .about-team > div{grid-column:1;grid-row:1}}
+@media(max-width:760px){.about-page .about-research,.about-page .about-team{grid-template-columns:1fr;width:calc(100% - 40px);padding-block:64px;gap:32px}.about-page .about-team > img{grid-row:3;margin-block-start:30px}.about-page .about-team > div{grid-column:1}}
 
 .about-click{position:relative}.about-click .about-more::after{content:"";position:absolute;inset:0}.about-click:focus-within{outline:1px solid #b9a7ff;outline-offset:4px}
 .about-page .about-others{font-style:italic;color:#b9a7ff;margin-top:25px}
@@ -186,7 +187,7 @@
 @media(max-width:760px){
   .about-page .about-hero::before{background-position:center,center,78% 44%;opacity:.56}
 }
-.about-page .about-team{padding-top:clamp(48px,5vw,80px)}
+
 
 /* Selected projects */
 .project-grid .project-card {
@@ -312,7 +313,7 @@
 .audit-stats dt{color:#c2c9dc;font-size:15px}
 .audit-stats dd{font-size:clamp(34px,4vw,56px);font-weight:600;letter-spacing:-.04em;margin:0;line-height:1.15}
 
-.audit-expertise{padding:78px 0;border-bottom:1px solid var(--line)}
+.audit-expertise{margin-block-start:var(--section-space);padding:78px 0;border-block:1px solid var(--line)}
 .audit-expertise ul{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 14px;margin:var(--heading-gap) 0 0;padding:0;list-style:none;color:#dce1f5}
 .audit-expertise li{display:flex;align-items:center;gap:12px}
 .audit-expertise li:before{content:'';flex:none;width:9px;height:9px;border:1px solid #b496ff;transform:rotate(45deg);background:#7454cf77}
@@ -491,7 +492,8 @@ main{overflow:clip}
 
 /* About Us: editable placeholders for real founder profiles and research references. */
 .about-page .about-founders,.about-page .about-publications{grid-column:1/-1;min-width:0;scroll-margin-top:100px}
-.about-page .about-team,.about-page .about-research{row-gap:40px}
+.about-page .about-research{row-gap:40px}
+.about-page .about-founders{margin-block-start:40px}
 .about-page .about-subheading{font-size:clamp(24px,2.5vw,36px);font-weight:600;line-height:1.2;letter-spacing:-.035em;margin:0 0 24px}
 .founder-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .founder-card{min-width:0;border:1px solid #ffffff18;background:linear-gradient(145deg,#17192c80,#0f142380);border-radius:12px;overflow:hidden}
@@ -509,7 +511,7 @@ main{overflow:clip}
 .about-page .publication-download p{font-size:14px;margin:5px 0 0}
 .pending-download{flex-shrink:0;font-size:14px;color:#a99bd6;font-weight:600;text-align:right}
 .pending-download small{display:block;color:#a7afc3;font-size:11px;font-weight:400;margin-top:5px}
-@media(max-width:760px){.founder-grid{gap:14px}.founder-copy{padding:16px}.founder-copy h4{font-size:16px}.about-page .about-team,.about-page .about-research{row-gap:30px}}
+@media(max-width:760px){.founder-grid{gap:14px}.founder-copy{padding:16px}.founder-copy h4{font-size:16px}.about-page .about-research{row-gap:30px}.about-page .about-founders{margin-block-start:30px}}
 @media(max-width:600px){.founder-grid,.publication-grid{grid-template-columns:1fr}.founder-portrait{aspect-ratio:1.7}.publication-download{align-items:flex-start;flex-direction:column;padding:18px}.pending-download{text-align:left}}
 
 .founder-link{display:inline-block;font-size:14px;color:#b9a7ff;font-weight:500;text-decoration:none}.founder-link:hover,.founder-link:focus-visible{color:#e5dcff;text-decoration:underline}
@@ -774,10 +776,10 @@ main{overflow:clip}
  .engineering-areas .expertise-art svg{width:128px;height:100px}
  .engineering-areas .expertise-item h3{margin:12px 0 14px;font-size:24px}
  .engineering-expertise .button{margin-top:30px}
- .detail .engineering-audit{grid-template-columns:1fr;gap:18px;text-align:center}
- .engineering-audit .audit-art{width:min(43.2%,135px);grid-row:1}
- .engineering-audit p:not(.eyebrow){font-size:16px;margin:auto}
- .review-actions{justify-content:center}
+ .detail .engineering-audit{grid-template-columns:1fr;gap:18px;text-align:left}
+ .engineering-audit .audit-art{width:min(43.2%,135px)}
+ .engineering-audit p:not(.eyebrow){font-size:16px}
+ .review-actions{justify-content:flex-start}
 }
 @media(max-width:380px){
  .review-actions .button{width:100%}
@@ -793,13 +795,11 @@ main{overflow:clip}
 
 /* Home: keep the project heading together when space allows. */
 #expertise{padding-bottom:40px}
-#expertise + .projects-section{padding-top:40px}
 .projects-section .projects-heading{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 32px}
 .projects-heading h2{text-wrap:balance}
 .projects-heading h2 span{white-space:nowrap}
 @media(max-width:768px){
   #expertise{padding-bottom:30px}
-  #expertise + .projects-section{padding-top:30px}
 }
 
 /* Shared page scale. The main landing page keeps its larger headline and animated hero. */
@@ -818,7 +818,7 @@ main{overflow:clip}
 @media(max-width:640px){
   :root{--page-title:clamp(32px,9.25vw,38px);--section-title:clamp(27px,8.25vw,36px);--label-gap:17px;--label-size:10px;--intro-size:15px}
 }
-main :is(.hero,.work-head,.about-hero,.audit-intro,.studio-grid,.section-heading,.team-section,.chapter,.closing,.about-block,.audit-expertise,#reviews,.audit-contact,.contact-section) .eyebrow{
+main :is(.hero,.work-head,.about-hero,.audit-intro,.studio-grid,.content-section,.projects-section,.team-section,.chapter,.closing,.about-block,.audit-expertise,#reviews,.audit-contact,.contact-section) .eyebrow{
   font-size:var(--label-size);line-height:1.5;font-weight:700;letter-spacing:2.1px;color:#b58aff;margin:0 0 var(--label-gap);
 }
 main :is(.about-hero,.audit-intro,.work-head) h1,
@@ -908,4 +908,25 @@ a[href^="mailto:"] > .action-icon {
   background-color:currentColor;
   -webkit-mask:var(--icon) center / contain no-repeat;
   mask:var(--icon) center / contain no-repeat;
+}
+
+/* Section labels share the same inset from the divider. Hero and card
+   labels use their own layout. Keep the extra space before standalone titles. */
+:root { --section-label-inset: calc(var(--section-space) * .4); }
+main :is(.studio-grid, .content-section, .team-section, .contact-section, .projects-section,
+          .chapter, .closing, .about-block, .audit-expertise, #reviews, .audit-contact) {
+  padding-block-start: var(--section-label-inset);
+}
+main :is(.studio-grid, .chapter:not(.chapter-split), .closing, .audit-expertise,
+          #reviews, .audit-contact, .contact-section, .about-block:not(.about-media):not(#roots)) > .eyebrow {
+  margin-block-end: calc(var(--label-gap) + var(--section-space) - var(--section-label-inset));
+}
+.about-page .about-team {row-gap:0}
+.chapter-split {row-gap:0;align-items:start}
+.chapter-split > .eyebrow {grid-column:1 / -1}
+#expertise .section-heading, .team-section, .about-page .about-research,
+.detail .engineering-audit {align-items:start}
+.detail .closing.contact-row > .button {align-self:flex-end}
+@media(max-width:640px){
+  .detail .closing.contact-row > .button {align-self:flex-start}
 }
