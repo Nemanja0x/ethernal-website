@@ -1,7 +1,9 @@
+import Link from 'next/link';
+import { metadataFor } from '@/app/seo';
 import StudioPage, { Block, ProcessSteps } from '@/components/StudioPage';
 import ProjectLogo from '@/components/ProjectLogo';
 import { projects } from '@/components/projects';
-export const metadata={title:'Venture Studio | Ethernal'};
+export const metadata = metadataFor('/venture');
 const stages = [
   {
     name: 'Discover',
@@ -44,7 +46,7 @@ export default function Venture(){
           </li>
         ))}
       </ul>
-      <a className="button button-outline" href="/projects#venture">Explore our ventures <span className="action-icon" aria-hidden="true"></span></a>
+      <Link prefetch={false} className="button button-outline" href="/projects#venture">Explore our ventures <span className="action-icon" aria-hidden="true"></span></Link>
     </section>
     <section className="section-wrap chapter venture-approach">
       <p className="eyebrow">Our approach</p>
@@ -67,7 +69,7 @@ export default function Venture(){
     </section>
     <Block label="Why Ethernal" title="Engineers at the Founding Table">
       <p>Our ventures are built by university professors, researchers and senior engineers with decades of experience in mission-critical systems.</p>
-      <a className="button button-outline" href="/about">About Ethernal <span className="action-icon" aria-hidden="true"></span></a>
+      <Link prefetch={false} className="button button-outline" href="/about">About Ethernal <span className="action-icon" aria-hidden="true"></span></Link>
     </Block>
     <Block id="investors" label="For investors" title="Invest in what’s next.">
       <p>We welcome investors who share our vision of building technology companies grounded in engineering excellence, scientific research and industry experience.</p>

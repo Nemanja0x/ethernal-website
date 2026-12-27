@@ -1,3 +1,4 @@
+import Link from 'next/link';
 const studios = [
   {
     id: 'venture', name: 'Venture Studio', title: 'We build companies.',
@@ -25,7 +26,7 @@ export default function Studios() {
         </div>
         <h4>{s.title}</h4>
         <p>{s.body}</p>
-        <a href={'/'+s.id}>{s.link} <span className="action-icon" aria-hidden="true"></span></a>
+        <Link prefetch={false} href={'/'+s.id}>{s.link} <span className="action-icon" aria-hidden="true"></span></Link>
       </article>)}
     </div>
   </section>

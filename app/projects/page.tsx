@@ -1,12 +1,10 @@
+import { metadataFor } from '@/app/seo';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import { Contact } from '@/components/Sections';
 import Portfolio from './Portfolio';
 
-export const metadata = {
-  title: 'Projects | Ethernal',
-  description: 'Explore projects from Ethernal’s Venture Studio and Engineering Studio in interoperability, AI security, cross-border payments and blockchain infrastructure.'
-};
+export const metadata = metadataFor('/projects');
 
 export default function ProjectsPage() {
   return (

@@ -1,4 +1,5 @@
-import { createWriteStream, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { createWriteStream, existsSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { finished } from 'node:stream/promises';
 import PDFDocument from 'pdfkit';
 
@@ -18,11 +19,30 @@ for (const p of papers) {
 }
 papers.sort((a,b) => b.year - a.year || a.title.localeCompare(b.title, 'en'));
 
+// Reuse the checked-in PDF only when both its inputs and its contents match.
+const output = 'public/Ethernal-Publications.pdf';
+const stamp = 'scripts/publications.sha256';
+const inputs = createHash('sha256');
+for (const path of [new URL(import.meta.url), 'data/publications.json', 'package-lock.json']) {
+  inputs.update(readFileSync(path, 'utf8').replace(/\r\n/g, '\n'));
+}
+for (const path of ['scripts/fonts/Inter_400Regular.ttf', 'scripts/fonts/Inter_700Bold.ttf',
+                   'public/brand/ethernal-symbol-gradient.png']) {
+  inputs.update(readFileSync(path));
+}
+const fingerprint = inputs.digest('hex');
+const signature = () => fingerprint + ' ' + createHash('sha256').update(readFileSync(output)).digest('hex');
+if (existsSync(output) && existsSync(stamp) && readFileSync(stamp, 'utf8').trim() === signature()) {
+  console.log('Publication PDF is current:', papers.length, 'publications');
+  process.exit(0);
+}
+
 const pdf = new PDFDocument({size:'A4', margin:0, autoFirstPage:false, bufferPages:true,
   info:{Title:'Scientific Publications | Ethernal', Author:'Ethernal', Subject:'Research by members of the Ethernal team'}});
 pdf.registerFont('regular', 'scripts/fonts/Inter_400Regular.ttf');
 pdf.registerFont('bold', 'scripts/fonts/Inter_700Bold.ttf');
-const out = createWriteStream('public/Ethernal-Publications.pdf');
+const temporary = output + '.' + process.pid + '.tmp';
+const out = createWriteStream(temporary);
 pdf.pipe(out);
 const ink='#151B32', violet='#6041B7', muted='#485470', rule='#DEE1EF';
 const left=41, right=554, column=98, width=right-column;
@@ -82,4 +102,6 @@ groups.forEach((group,page)=>{
 });
 pdf.end();
 await finished(out);
+renameSync(temporary, output);
+writeFileSync(stamp, signature() + '\n');
 console.log('Rendered', papers.length, 'publications on', groups.length, 'pages');

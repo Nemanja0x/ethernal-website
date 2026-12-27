@@ -151,7 +151,7 @@
       {
         "scope": "Celestia-app",
         "period": "Q3 2023",
-        "report": "https://github.com/celestiaorg/celestia-app/blob/main/docs/audit/informal-systems-v2.pdf"
+        "report": "https://github.com/celestiaorg/celestia-app/blob/main/docs/audit/informal-systems.pdf"
       },
       {
         "scope": "Celestia-app",
@@ -230,7 +230,7 @@
   {
     "name": "Neutron",
     "logo": "/images/audits/13.png",
-    "url": "https://neutron.org/",
+    "url": "https://github.com/neutron-org",
     "reviews": [
       {
         "scope": "Code Inspection and Protocol Analysis",
@@ -380,7 +380,7 @@
   {
     "name": "Duality",
     "logo": "/images/audits/16.png",
-    "url": "https://duality.xyz/",
+    "url": "https://github.com/duality-labs",
     "reviews": [
       {
         "scope": "DEX - combination of AMMs and order books advantages",
@@ -427,7 +427,7 @@
   {
     "name": "Skip",
     "logo": "/images/audits/14.png",
-    "url": "https://skip.money/",
+    "url": "https://github.com/skip-mev",
     "reviews": [
       {
         "scope": "Skip: MEV Tendermint",

@@ -1,9 +1,10 @@
+import { metadataFor } from '@/app/seo';
 import publications from '@/data/publications.json';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import Image from 'next/image';
 
-export const metadata = {title:'About Us | Ethernal'};
+export const metadata = metadataFor('/about');
 
 const selectedPapers = publications
   .filter(paper => paper.selected)

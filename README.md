@@ -1,47 +1,41 @@
-# Ethernal website — v0.1
+# Ethernal website
 
-A functional Next.js homepage prototype based on the agreed visual direction.
+The public site uses the Next.js App Router, TypeScript and React. The six page routes are pre-rendered. Run the Next.js server in production for responsive image optimization.
 
-## Requirements
-- Node.js 20.9 or newer
-- npm
+## Local development
 
-## Run locally
+Use Node.js 20.9 or newer and npm. The production build was tested on Node.js 24.
 
-```bash
-npm install
+```sh
+npm ci
 npm run dev
 ```
 
-Open http://localhost:3000.
+Open [localhost:3000](http://localhost:3000).
 
-## Production build
+## Release
 
-```bash
+From a clean checkout, install development dependencies as well as production dependencies. The build uses TypeScript, Tailwind and PDFKit.
+
+```sh
+npm ci
+npm audit
 npm run build
-npm run start
+npm start
 ```
 
-## Structure
-- `app/` — Next.js app entry point and global styles
-- `components/` — header, brand mark, hero and homepage sections
-- `public/brand/` — supplied original logo and transparent gradient symbol
-- `public/images/` — the two approved technical visuals
+Deploy with a Next.js host or run the production server behind HTTPS. Keep the public directory with the build. The canonical origin in `app/seo.ts` is [ethernal.tech](https://ethernal.tech). Restrict indexing of staging hosts at the hosting layer.
 
-## Notes
-- Navigation labels and project descriptions are draft content for review.
-- The existing `ethernal.tech` website is not changed or connected to this project.
-- Background animation is intentionally postponed until the static design is approved.
-- Replace `info@ethernal.tech` if another public contact address should be used.
+Before release, check the six routes on mobile and desktop, including the menu, project filters, audit report links, publication download and contact links. Confirm that the production host serves `/robots.txt`, `/sitemap.xml`, `/favicon.ico` and `/brand/social.png`.
 
-## Research publications
+## Editing content
 
-Edit `data/publications.json` to add a publication once its authorship is clear.
-Use a new stable id, title, ordered authors, venue and numeric year. Add an HTTPS
-`url` and a unique positive integer `selected` to feature a paper on About Us.
-The list follows selected order. The PDF includes every entry in reverse
-chronological order. Unconfirmed entries belong outside this public dataset.
+- `app/` contains the pages and shared styles. Homepage sections live in `components/`.
+- `components/projects.ts` supplies the project listings and the homepage selection.
+- `app/audits/reviews.json` groups reviews by organization. Omit the report URL when a public report is unavailable. This keeps the review visible and excludes it from the “With report” filter.
+- `data/publications.json` supplies the bibliography. Set a unique positive `selected` rank and a publication URL to feature a paper on About Us.
+- `app/seo.ts` supplies page metadata and sitemap URLs. The social preview and logo are in `public/brand/`. Local DM Sans files and their license are in `public/fonts/`.
 
-Run `npm run publications` to refresh `public/Ethernal-Publications.pdf` after
-editing the data during development. Both `npm run dev` and `npm run build`
-regenerate the PDF at startup. Commit the refreshed PDF with the data.
+## Publication PDF
+
+Run `npm run publications` after editing the list. Both `npm run dev` and `npm run build` also validate the data and regenerate the PDF if its inputs or the file changed. Commit `public/Ethernal-Publications.pdf` and `scripts/publications.sha256` with the source changes. Removing the checksum file forces a rebuild.

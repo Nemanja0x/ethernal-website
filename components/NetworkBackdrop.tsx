@@ -1,3 +1,5 @@
+import SignalVisibility from './SignalVisibility';
+
 const links = [
   ['M744 310 V132 Q744 110 722 110 H436 Q414 110 414 88 V61 H143',143,61,45],
   ['M744 310 V97 Q744 75 766 75 H1132 Q1154 75 1154 53 V29',1154,29,52],
@@ -14,7 +16,7 @@ const links = [
 ] as const;
 const quorum = links.map(l=>l[3]).sort((a,b)=>a-b)[8];
 export default function NetworkBackdrop(){
-  return <div className="signals">
+  return <SignalVisibility>
     <input type="checkbox" aria-label="Pause background animation" className="signal-pause"/>
     <svg aria-hidden="true" viewBox="0 0 1440 680" preserveAspectRatio="none">
       <style>{links.map(([, , ,a],i)=>{
@@ -63,5 +65,5 @@ export default function NetworkBackdrop(){
         <circle cx="744" cy="310" r="66" fill="url(#halo)"/>
       </g>
     </svg>
-  </div>
+  </SignalVisibility>
 }

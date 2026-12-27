@@ -1,12 +1,10 @@
+import { metadataFor } from '@/app/seo';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import Directory from './Directory';
 import organizations from './reviews.json';
 
-export const metadata = {
-  title: 'Security & Audits | Ethernal',
-  description: 'Explore security reviews by Ethernal engineers, from consensus protocols and smart contracts to cross-chain bridges.'
-};
+export const metadata = metadataFor('/audits');
 
 const expertise = ['Blockchain Protocols', 'Consensus Mechanisms', 'Smart Contracts', 'Cross-Chain Bridges',
   'DeFi Protocols', 'Zero-Knowledge Systems', 'Distributed Systems', 'Wallet Infrastructure'];

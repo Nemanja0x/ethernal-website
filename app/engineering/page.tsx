@@ -1,7 +1,9 @@
+import Link from 'next/link';
+import { metadataFor } from '@/app/seo';
 import StudioPage, { ProcessSteps } from '@/components/StudioPage';
 import ExpertiseItems from '@/components/Expertise';
 
-export const metadata = { title: 'Engineering Studio | Ethernal' };
+export const metadata = metadataFor('/engineering');
 
 const stages = [
   {
@@ -34,7 +36,7 @@ export default function Engineering() {
       <div className="engineering-areas">
         <ExpertiseItems detailed />
       </div>
-      <a className="button button-outline" href="/projects#engineering">Explore engineering projects <span className="action-icon" aria-hidden="true"></span></a>
+      <Link prefetch={false} className="button button-outline" href="/projects#engineering">Explore engineering projects <span className="action-icon" aria-hidden="true"></span></Link>
     </section>
     <section className="section-wrap chapter delivery-process" id="how-we-deliver" aria-labelledby="delivery-heading">
       <p className="eyebrow">Working Together</p>
@@ -47,7 +49,7 @@ export default function Engineering() {
         <h2 id="security-heading">Security &amp; Audits</h2>
         <p>We find security flaws in your architecture and code.</p>
         <div className="review-actions">
-          <a className="button button-outline" href="/audits">Explore audits <span className="action-icon" aria-hidden="true"></span></a>
+          <Link prefetch={false} className="button button-outline" href="/audits">Explore audits <span className="action-icon" aria-hidden="true"></span></Link>
         </div>
       </div>
       <div className="audit-art" aria-hidden="true"/>
