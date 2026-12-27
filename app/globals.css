@@ -153,9 +153,15 @@
 /* Editorial emphasis on research and the people behind Ethernal. */
 .about-page .about-research{grid-template-columns:minmax(0,.77fr) minmax(0,1.23fr);gap:clamp(32px,5vw,72px);padding-block:clamp(68px,9vw,120px)}
 .about-page .about-team{grid-template-columns:minmax(0,1.45fr) minmax(0,.78fr);gap:clamp(32px,5vw,72px);padding-block:clamp(80px,11vw,150px);width:min(1320px,calc(100% - 80px));background:radial-gradient(ellipse at 24% 45%,rgba(115,82,193,.08),transparent 65%)}
-.about-page .about-team > .eyebrow{grid-column:1/-1}
+.about-page .about-team > .eyebrow{grid-column:-2/-1}
 .about-page .about-team > img{grid-column:1;grid-row:2;mask-image:none}
 .about-page .about-team > div{grid-column:2;grid-row:2}
+@media (min-width: 961px) {
+  .about-page .about-team > div {
+    align-self: start;
+    margin-block-start: 64px;
+  }
+}
 .about-page .about-research > img{mask-image:none}
 .about-page .about-research h2{font-size:clamp(38px,4.2vw,60px);line-height:1.05;letter-spacing:-.05em}
 .about-page .about-team h2{font-size:clamp(48px,6.7vw,92px);line-height:1.03;letter-spacing:-.055em;margin-bottom:30px}
