@@ -27,7 +27,7 @@ export const projects = [
     url: 'https://www.bis.org/project/mandala',
   },
   {
-    name: 'Blade', logo: 'blade.svg', studio: 'Venture Studio', area: 'Blockchain Infrastructure',
+    name: 'Blade', logo: 'blade.png', studio: 'Venture Studio', area: 'Blockchain Infrastructure',
     challenge: 'Teams building their own blockchain need fast, final transactions without giving up existing Ethereum tools.',
     contribution: 'We built an EVM-compatible blockchain with instant finality and a native bridge. Teams can deploy Solidity contracts and move assets across networks.',
     technologies: ['EVM', 'IBFT 2.0', 'Solidity'],

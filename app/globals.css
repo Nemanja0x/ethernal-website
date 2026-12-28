@@ -511,6 +511,7 @@ main{overflow:clip}
 }
 
 .project-logo[src$="/flare.svg"]{filter:none}
+.project-logo[src$="/blade.png"]{filter:none;mix-blend-mode:screen}
 
 /* Site-wide vertical rhythm: content sections use the same padding.
    Introductory heroes, headers, footers, and card internals retain their own spacing. */
